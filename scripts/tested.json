@@ -1,0 +1,47 @@
+{
+ "note": "Scripts that passed the 2-year test (both years positive, costs included). BOT_PAPER v1s promotes ONLY these script+asset pairs.",
+ "items": [
+  {
+   "name": "S8841-VPBreakPD-H4",
+   "asset": "XAUUSDm",
+   "y1_R": 25.6,
+   "y2_R": 24.1,
+   "added": "2026-12-03"
+  },
+  {
+   "name": "S8842-PDHLBreakDay-H2",
+   "asset": "US30m",
+   "y1_R": 2.8,
+   "y2_R": 15.1,
+   "added": "2026-12-03"
+  },
+  {
+   "name": "S8843-DonchDay80-H4",
+   "asset": "JP225m",
+   "y1_R": 4.3,
+   "y2_R": 14.6,
+   "added": "2026-12-03"
+  },
+  {
+   "name": "S8844-ORB-US30-H2",
+   "asset": "BTCUSDm",
+   "y1_R": 6.9,
+   "y2_R": 9.8,
+   "added": "2026-12-03"
+  },
+  {
+   "name": "S8845-KeltnerMomo-H4",
+   "asset": "XAUUSDm",
+   "y1_R": 13.3,
+   "y2_R": 8.6,
+   "added": "2026-12-03"
+  },
+  {
+   "name": "S8846-TrendDayPull-H4",
+   "asset": "USTECm",
+   "y1_R": 5.8,
+   "y2_R": 4.2,
+   "added": "2026-12-03"
+  }
+ ]
+}
