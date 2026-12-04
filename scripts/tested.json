@@ -42,6 +42,41 @@
    "y1_R": 5.8,
    "y2_R": 4.2,
    "added": "2026-12-03"
+  },
+  {
+   "name": "S8851-IBSGold-2h-H4",
+   "asset": "XAUUSDm",
+   "y1_R": 38.7,
+   "y2_R": 16.4,
+   "added": "2026-12-04"
+  },
+  {
+   "name": "S8852-KSTGold-1h-H4",
+   "asset": "XAUUSDm",
+   "y1_R": 15.9,
+   "y2_R": 13.7,
+   "added": "2026-12-04"
+  },
+  {
+   "name": "S8853-KeltnerJP-2h-H4",
+   "asset": "JP225m",
+   "y1_R": 12.3,
+   "y2_R": 12.1,
+   "added": "2026-12-04"
+  },
+  {
+   "name": "S8854-KeltnerUS30-1h-H4",
+   "asset": "US30m",
+   "y1_R": 13.6,
+   "y2_R": 12.3,
+   "added": "2026-12-04"
+  },
+  {
+   "name": "S8855-MavWGold-H4",
+   "asset": "XAUUSDm",
+   "y1_R": 7.4,
+   "y2_R": 6.1,
+   "added": "2026-12-04"
   }
  ]
 }
