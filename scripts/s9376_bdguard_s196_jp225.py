@@ -25,8 +25,10 @@ if _sl is not None:
 def signals_series(d):
     s = np.asarray(_raw(d)).copy()
     t = d.get("time")
-    if t is None or len(s) == 0:
+    if len(s) == 0:
         return s
+    if t is None:                      # no candle times -> cannot check the hours -> no trade (safe)
+        return np.zeros_like(s)
     t = np.asarray(t, dtype="int64")
     for i in np.nonzero(s)[0]:
         h = _dt.datetime.fromtimestamp(int(t[i]) + TF_MIN * 60, _CAI).hour
