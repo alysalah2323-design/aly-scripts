@@ -10,7 +10,20 @@ try:
 except Exception:
     _CAI = _dt.timezone(_dt.timedelta(hours=2))
 
-_O, _raw, _sl = BG.make("S96-TrendMagic", "USTEC")
+try:                                   # import the original by its file name (same module the main bot already uses -> shared numba cache)
+    import s96_trendmagic as _O
+    if getattr(_O, "NAME", "") != "S96-TrendMagic":
+        raise ImportError("not the expected original")
+
+    def _raw(d, _o=_O):
+        n = len(d["close"])
+        sym = str(d.get("symbol", "") or "").upper()
+        if sym and not sym.startswith("USTEC"):
+            return np.zeros(n, np.int8)
+        return np.nan_to_num(np.asarray(_o.signals_series(d), float)).astype(np.int8)
+    _sl = (lambda d: _O.sl_series(d)) if hasattr(_O, "sl_series") else None
+except Exception:
+    _O, _raw, _sl = BG.make("S96-TrendMagic", "USTEC")
 NAME = "S9377-BDG-S96-USTEC"
 TF_MIN = 60
 H0, H1 = 8, 14          # Cairo hours when a new trade may start (entry = next candle open)

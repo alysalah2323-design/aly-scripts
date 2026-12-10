@@ -10,7 +10,20 @@ try:
 except Exception:
     _CAI = _dt.timezone(_dt.timedelta(hours=2))
 
-_O, _raw, _sl = BG.make("S196-IchimokuTK", "JP225")
+try:                                   # import the original by its file name (same module the main bot already uses -> shared numba cache)
+    import s196_ichimoku as _O
+    if getattr(_O, "NAME", "") != "S196-IchimokuTK":
+        raise ImportError("not the expected original")
+
+    def _raw(d, _o=_O):
+        n = len(d["close"])
+        sym = str(d.get("symbol", "") or "").upper()
+        if sym and not sym.startswith("JP225"):
+            return np.zeros(n, np.int8)
+        return np.nan_to_num(np.asarray(_o.signals_series(d), float)).astype(np.int8)
+    _sl = (lambda d: _O.sl_series(d)) if hasattr(_O, "sl_series") else None
+except Exception:
+    _O, _raw, _sl = BG.make("S196-IchimokuTK", "JP225")
 NAME = "S9376-BDG-S196-JP225"
 TF_MIN = 15
 H0, H1 = 14, 18          # Cairo hours when a new trade may start (entry = next candle open)
