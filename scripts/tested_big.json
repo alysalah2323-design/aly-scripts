@@ -1,0 +1,257 @@
+{
+ "note": "BIG bot only (full lot there, fast lane via BOT_PAPER v1u). The SMALL bot never reads this file.",
+ "items": [
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "XAUUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "XAGUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "BTCUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "USTECm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "US30m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "JP225m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "DE30m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "UK100m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "HK50m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "STOXX50m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "USOILm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "USDJPYm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "GBPUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "XAUUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "XAGUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "BTCUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "USTECm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "US30m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "JP225m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "DE30m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "UK100m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "HK50m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "STOXX50m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "USOILm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "USDJPYm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "GBPUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "XAUUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "XAGUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "BTCUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "USTECm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "US30m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "JP225m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "DE30m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "UK100m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "HK50m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "STOXX50m",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "USOILm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "USDJPYm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "GBPUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  }
+ ]
+}
