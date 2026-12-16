@@ -420,6 +420,18 @@
    "asset": "GBPUSDm",
    "added": "2026-12-15",
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
+  },
+  {
+   "name": "S9406-KMomo-USTEC-Asia",
+   "asset": "USTECm",
+   "added": "2026-12-16",
+   "why": "daily batch 16 Dec: FAST (~75 min), 6/week, avg +0.11R, both halves +, luck checks passed"
+  },
+  {
+   "name": "S9407-VPBreak-BTC",
+   "asset": "BTCUSDm",
+   "added": "2026-12-16",
+   "why": "daily batch 16 Dec: MEDIUM (~3.5 h), 5/week, avg +0.10R, both years +, luck checks passed"
   }
  ]
 }

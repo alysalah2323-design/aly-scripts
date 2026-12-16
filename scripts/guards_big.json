@@ -1,4 +1,12 @@
 {
  "note": "Extra bad-day guards for the BIG bot (52z9 loads them): mod, name, magic, asset, tf",
- "items": []
+ "items": [
+  {
+   "mod": "s9408_bdguard_tdpull_us30",
+   "name": "S9408-BDG-TDPull-US30",
+   "magic": 990408,
+   "asset": "US30m",
+   "tf": "M30"
+  }
+ ]
 }
