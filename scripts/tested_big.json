@@ -68,24 +68,6 @@
    "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
   },
   {
-   "name": "S9403-ALY-MTF-Medium",
-   "asset": "EURUSDm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9403-ALY-MTF-Medium",
-   "asset": "USDJPYm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9403-ALY-MTF-Medium",
-   "asset": "GBPUSDm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
    "name": "S9404-ALY-MTF-Long",
    "asset": "XAUUSDm",
    "added": "2026-12-15",
@@ -148,24 +130,6 @@
   {
    "name": "S9404-ALY-MTF-Long",
    "asset": "USOILm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9404-ALY-MTF-Long",
-   "asset": "EURUSDm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9404-ALY-MTF-Long",
-   "asset": "USDJPYm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9404-ALY-MTF-Long",
-   "asset": "GBPUSDm",
    "added": "2026-12-15",
    "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
   },
@@ -236,24 +200,6 @@
    "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
   },
   {
-   "name": "S9405-ALY-MTF-Swing",
-   "asset": "EURUSDm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9405-ALY-MTF-Swing",
-   "asset": "USDJPYm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9405-ALY-MTF-Swing",
-   "asset": "GBPUSDm",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
    "name": "S9401-ALY-MTF-Scalp",
    "asset": "XAUUSDm",
    "added": "2026-12-15",
@@ -320,24 +266,6 @@
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
   },
   {
-   "name": "S9401-ALY-MTF-Scalp",
-   "asset": "EURUSDm",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9401-ALY-MTF-Scalp",
-   "asset": "USDJPYm",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9401-ALY-MTF-Scalp",
-   "asset": "GBPUSDm",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
    "name": "S9402-ALY-MTF-Short",
    "asset": "XAUUSDm",
    "added": "2026-12-15",
@@ -400,24 +328,6 @@
   {
    "name": "S9402-ALY-MTF-Short",
    "asset": "USOILm",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9402-ALY-MTF-Short",
-   "asset": "EURUSDm",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9402-ALY-MTF-Short",
-   "asset": "USDJPYm",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9402-ALY-MTF-Short",
-   "asset": "GBPUSDm",
    "added": "2026-12-15",
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
   },
