@@ -342,6 +342,36 @@
    "asset": "BTCUSDm",
    "added": "2026-12-16",
    "why": "daily batch 16 Dec: MEDIUM (~3.5 h), 5/week, avg +0.10R, both years +, luck checks passed"
+  },
+  {
+   "name": "S9403-ALY-MTF-Medium",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9404-ALY-MTF-Long",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9405-ALY-MTF-Swing",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
+  },
+  {
+   "name": "S9401-ALY-MTF-Scalp",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
+  },
+  {
+   "name": "S9402-ALY-MTF-Short",
+   "asset": "EURUSDm",
+   "added": "2026-12-15",
+   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
   }
  ]
 }
