@@ -195,6 +195,16 @@
    "name": "S9407-VPBreak-BTC",
    "asset": "BTCUSDm",
    "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9409-DonchVol-Gold-Morning",
+   "asset": "XAUUSDm",
+   "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9410-PDHL-Gold-Asia",
+   "asset": "XAUUSDm",
+   "why": "daily batch 2-year test"
   }
  ],
  "keep": [

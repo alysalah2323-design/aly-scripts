@@ -372,6 +372,18 @@
    "asset": "EURUSDm",
    "added": "2026-12-15",
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
+  },
+  {
+   "name": "S9409-DonchVol-Gold-Morning",
+   "asset": "XAUUSDm",
+   "added": "2026-12-17",
+   "why": "daily batch 17 Dec: MEDIUM (~45 min, max 2h), 2.2/week, avg +0.14R, win 49%, both halves +, luck checks passed"
+  },
+  {
+   "name": "S9410-PDHL-Gold-Asia",
+   "asset": "XAUUSDm",
+   "added": "2026-12-17",
+   "why": "daily batch 17 Dec: LONG (max 4h, typical ~45 min), 2.7/week, avg +0.16R, win 49%, both halves +, luck checks passed, 5-year +12R"
   }
  ]
 }

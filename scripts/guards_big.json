@@ -7,6 +7,13 @@
    "magic": 990408,
    "asset": "US30m",
    "tf": "M30"
+  },
+  {
+   "mod": "s9411_bdguard_kst_gold",
+   "name": "S9411-BDG-KST-Gold",
+   "magic": 990411,
+   "asset": "XAUUSDm",
+   "tf": "H1"
   }
  ]
 }
