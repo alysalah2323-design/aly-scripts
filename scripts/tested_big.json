@@ -234,6 +234,18 @@
    "asset": "XAUUSDm",
    "added": "2026-12-17",
    "why": "daily batch 17 Dec: LONG (max 4h, typical ~45 min), 2.7/week, avg +0.16R, win 49%, both halves +, luck checks passed, 5-year +12R"
+  },
+  {
+   "name": "S9412-IBS-BTC-H1",
+   "asset": "BTCUSDm",
+   "added": "2026-12-18",
+   "why": "daily batch 18 Dec: LONG (max 4h, typical ~4h), 2.7/week, avg +0.12R, win 48%, both halves +, luck checks passed, 5-year +3.9R (weak: 3 of 6 years +)"
+  },
+  {
+   "name": "S9413-Squeeze-JP225-Day",
+   "asset": "JP225m",
+   "added": "2026-12-18",
+   "why": "daily batch 18 Dec: MEDIUM (max 2h, 02-14 Cairo), 3.1/week, avg +0.11R, win 52%, both halves +, luck checks passed, 5-year +26.9R"
   }
  ]
 }

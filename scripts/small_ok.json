@@ -195,6 +195,16 @@
    "name": "S9410-PDHL-Gold-Asia",
    "asset": "XAUUSDm",
    "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9412-IBS-BTC-H1",
+   "asset": "BTCUSDm",
+   "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9413-Squeeze-JP225-Day",
+   "asset": "JP225m",
+   "why": "daily batch 2-year test"
   }
  ],
  "keep": [

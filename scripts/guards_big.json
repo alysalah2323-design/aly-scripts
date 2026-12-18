@@ -14,6 +14,13 @@
    "magic": 990411,
    "asset": "XAUUSDm",
    "tf": "H1"
+  },
+  {
+   "mod": "s9414_bdguard_ibs_ustec",
+   "name": "S9414-BDG-IBS-USTEC",
+   "magic": 990414,
+   "asset": "USTECm",
+   "tf": "H1"
   }
  ]
 }
