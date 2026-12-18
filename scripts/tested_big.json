@@ -51,18 +51,6 @@
   },
   {
    "name": "S9403-ALY-MTF-Medium",
-   "asset": "HK50m",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9403-ALY-MTF-Medium",
-   "asset": "STOXX50m",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9403-ALY-MTF-Medium",
    "asset": "USOILm",
    "added": "2026-12-15",
    "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
@@ -112,18 +100,6 @@
   {
    "name": "S9404-ALY-MTF-Long",
    "asset": "UK100m",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9404-ALY-MTF-Long",
-   "asset": "HK50m",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9404-ALY-MTF-Long",
-   "asset": "STOXX50m",
    "added": "2026-12-15",
    "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
   },
@@ -183,18 +159,6 @@
   },
   {
    "name": "S9405-ALY-MTF-Swing",
-   "asset": "HK50m",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9405-ALY-MTF-Swing",
-   "asset": "STOXX50m",
-   "added": "2026-12-15",
-   "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
-  },
-  {
-   "name": "S9405-ALY-MTF-Swing",
    "asset": "USOILm",
    "added": "2026-12-15",
    "why": "MTF family (Aly 15 Dec): straight to BIG, full lot, no 2-year gate"
@@ -249,18 +213,6 @@
   },
   {
    "name": "S9401-ALY-MTF-Scalp",
-   "asset": "HK50m",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9401-ALY-MTF-Scalp",
-   "asset": "STOXX50m",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9401-ALY-MTF-Scalp",
    "asset": "USOILm",
    "added": "2026-12-15",
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
@@ -310,18 +262,6 @@
   {
    "name": "S9402-ALY-MTF-Short",
    "asset": "UK100m",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9402-ALY-MTF-Short",
-   "asset": "HK50m",
-   "added": "2026-12-15",
-   "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
-  },
-  {
-   "name": "S9402-ALY-MTF-Short",
-   "asset": "STOXX50m",
    "added": "2026-12-15",
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
   },
