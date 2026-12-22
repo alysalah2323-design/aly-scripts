@@ -205,6 +205,24 @@
    "name": "S9413-Squeeze-JP225-Day",
    "asset": "JP225m",
    "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9415-Simple-USTEC-Asia",
+   "asset": "USTECm",
+   "added": "2026-12-22",
+   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +45R (5 of 6 years +), slow 8h"
+  },
+  {
+   "name": "S9416-TrendRunner-USTEC",
+   "asset": "USTECm",
+   "added": "2026-12-22",
+   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +11R (4 of 6 years +), medium 4h"
+  },
+  {
+   "name": "S9417-DE30Lead-USTEC",
+   "asset": "USTECm",
+   "added": "2026-12-22",
+   "why": "Aly idea 22 Dec (Germany leads Nasdaq): 5 years +93R bot-like, picked on 2021-23 still + 2024-26, slow 6h"
   }
  ],
  "keep": [
