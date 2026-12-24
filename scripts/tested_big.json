@@ -301,6 +301,12 @@
    "asset": "XAUUSDm",
    "added": "2026-12-24",
    "why": "gold recent-years trial (Aly 24 Dec): 2-year luck checks pass, 2024-26 all +, full 5y -14R -> BIG ONLY, not small_ok"
+  },
+  {
+   "name": "S9424-TDPull-DE30-Slow",
+   "asset": "DE30m",
+   "added": "2026-12-24",
+   "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h"
   }
  ]
 }

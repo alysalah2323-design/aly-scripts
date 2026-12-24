@@ -254,6 +254,12 @@
    "asset": "USTECm",
    "added": "2026-12-24",
    "why": "daily batch 24 Dec (gold/BTC dry on 5 years): 2-year luck checks + 5 years +5R, trades ~2.8h, hold 8h"
+  },
+  {
+   "name": "S9424-TDPull-DE30-Slow",
+   "asset": "DE30m",
+   "added": "2026-12-24",
+   "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h"
   }
  ],
  "keep": [
