@@ -248,6 +248,12 @@
    "asset": "XAUUSDm",
    "added": "2026-12-23",
    "why": "daily batch 23 Dec: 2-year luck checks + 5 years +8R (4 of 6 years +), slow 8h"
+  },
+  {
+   "name": "S9422-IBS-USTEC-Slow",
+   "asset": "USTECm",
+   "added": "2026-12-24",
+   "why": "daily batch 24 Dec (gold/BTC dry on 5 years): 2-year luck checks + 5 years +5R, trades ~2.8h, hold 8h"
   }
  ],
  "keep": [
