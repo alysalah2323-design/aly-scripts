@@ -295,6 +295,12 @@
    "asset": "USTECm",
    "added": "2026-12-24",
    "why": "daily batch 24 Dec (gold/BTC dry on 5 years): 2-year luck checks + 5 years +5R, trades ~2.8h, hold 8h"
+  },
+  {
+   "name": "S9423-TDPull-Gold-Slow",
+   "asset": "XAUUSDm",
+   "added": "2026-12-24",
+   "why": "gold recent-years trial (Aly 24 Dec): 2-year luck checks pass, 2024-26 all +, full 5y -14R -> BIG ONLY, not small_ok"
   }
  ]
 }
