@@ -307,6 +307,24 @@
    "asset": "DE30m",
    "added": "2026-12-24",
    "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h"
+  },
+  {
+   "name": "S9425-MACDPull-Gold-Night",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "daily batch 26 Dec (gold day 3, idea from weekly factory S9708): 2-year luck checks + 5 years +21R (5/6 yrs), medium ~4h"
+  },
+  {
+   "name": "S9426-RSIRegime-Gold-PM",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "daily batch 26 Dec (gold day 3, idea S9718): 2-year luck checks + 5 years +32R, slow ~4-5h"
+  },
+  {
+   "name": "S9427-OBVLead-Gold-Slow",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h"
   }
  ]
 }
