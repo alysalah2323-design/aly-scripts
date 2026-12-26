@@ -233,31 +233,36 @@
    "name": "S9410-PDHL-Gold-Asia",
    "asset": "XAUUSDm",
    "added": "2026-12-17",
-   "why": "daily batch 17 Dec: LONG (max 4h, typical ~45 min), 2.7/week, avg +0.16R, win 49%, both halves +, luck checks passed, 5-year +12R"
+   "why": "daily batch 17 Dec: LONG (max 4h, typical ~45 min), 2.7/week, avg +0.16R, win 49%, both halves +, luck checks passed, 5-year +12R",
+   "proof": "fast"
   },
   {
    "name": "S9412-IBS-BTC-H1",
    "asset": "BTCUSDm",
    "added": "2026-12-18",
-   "why": "daily batch 18 Dec: LONG (max 4h, typical ~4h), 2.7/week, avg +0.12R, win 48%, both halves +, luck checks passed, 5-year +3.9R (weak: 3 of 6 years +)"
+   "why": "daily batch 18 Dec: LONG (max 4h, typical ~4h), 2.7/week, avg +0.12R, win 48%, both halves +, luck checks passed, 5-year +3.9R (weak: 3 of 6 years +)",
+   "proof": "fast"
   },
   {
    "name": "S9413-Squeeze-JP225-Day",
    "asset": "JP225m",
    "added": "2026-12-18",
-   "why": "daily batch 18 Dec: MEDIUM (max 2h, 02-14 Cairo), 3.1/week, avg +0.11R, win 52%, both halves +, luck checks passed, 5-year +26.9R"
+   "why": "daily batch 18 Dec: MEDIUM (max 2h, 02-14 Cairo), 3.1/week, avg +0.11R, win 52%, both halves +, luck checks passed, 5-year +26.9R",
+   "proof": "fast"
   },
   {
    "name": "S9415-Simple-USTEC-Asia",
    "asset": "USTECm",
    "added": "2026-12-22",
-   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +45R (5 of 6 years +), slow 8h"
+   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +45R (5 of 6 years +), slow 8h",
+   "proof": "fast"
   },
   {
    "name": "S9416-TrendRunner-USTEC",
    "asset": "USTECm",
    "added": "2026-12-22",
-   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +11R (4 of 6 years +), medium 4h"
+   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +11R (4 of 6 years +), medium 4h",
+   "proof": "fast"
   },
   {
    "name": "S9417-DE30Lead-USTEC",
@@ -270,31 +275,36 @@
    "asset": "JP225m",
    "added": "2026-12-23",
    "why": "S19-InsideBar fixed (Aly 23 Dec, Loss reasons): 1h candles, 02-08 Cairo, TP 2R; 2-year +9.5/+6.8R, 5 years +32R (4 of 6 years +), ~4h trades",
-   "replaces": "S19-InsideBar"
+   "replaces": "S19-InsideBar",
+   "proof": "fast"
   },
   {
    "name": "S9419-KST-Gold-H1",
    "asset": "XAUUSDm",
    "added": "2026-12-23",
-   "why": "daily batch 23 Dec (JP225/US30 dry -> gold): 2-year luck checks + 5 years +11R, slow 8h"
+   "why": "daily batch 23 Dec (JP225/US30 dry -> gold): 2-year luck checks + 5 years +11R, slow 8h",
+   "proof": "fast"
   },
   {
    "name": "S9420-IBS-Gold-H1",
    "asset": "XAUUSDm",
    "added": "2026-12-23",
-   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +7R, medium 4h"
+   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +7R, medium 4h",
+   "proof": "fast"
   },
   {
    "name": "S9421-IBS-Gold-Slow",
    "asset": "XAUUSDm",
    "added": "2026-12-23",
-   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +8R (4 of 6 years +), slow 8h"
+   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +8R (4 of 6 years +), slow 8h",
+   "proof": "fast"
   },
   {
    "name": "S9422-IBS-USTEC-Slow",
    "asset": "USTECm",
    "added": "2026-12-24",
-   "why": "daily batch 24 Dec (gold/BTC dry on 5 years): 2-year luck checks + 5 years +5R, trades ~2.8h, hold 8h"
+   "why": "daily batch 24 Dec (gold/BTC dry on 5 years): 2-year luck checks + 5 years +5R, trades ~2.8h, hold 8h",
+   "proof": "fast"
   },
   {
    "name": "S9423-TDPull-Gold-Slow",
@@ -306,25 +316,29 @@
    "name": "S9424-TDPull-DE30-Slow",
    "asset": "DE30m",
    "added": "2026-12-24",
-   "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h"
+   "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h",
+   "proof": "fast"
   },
   {
    "name": "S9425-MACDPull-Gold-Night",
    "asset": "XAUUSDm",
    "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea from weekly factory S9708): 2-year luck checks + 5 years +21R (5/6 yrs), medium ~4h"
+   "why": "daily batch 26 Dec (gold day 3, idea from weekly factory S9708): 2-year luck checks + 5 years +21R (5/6 yrs), medium ~4h",
+   "proof": "fast"
   },
   {
    "name": "S9426-RSIRegime-Gold-PM",
    "asset": "XAUUSDm",
    "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea S9718): 2-year luck checks + 5 years +32R, slow ~4-5h"
+   "why": "daily batch 26 Dec (gold day 3, idea S9718): 2-year luck checks + 5 years +32R, slow ~4-5h",
+   "proof": "fast"
   },
   {
    "name": "S9427-OBVLead-Gold-Slow",
    "asset": "XAUUSDm",
    "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h"
+   "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h",
+   "proof": "fast"
   }
  ]
 }
