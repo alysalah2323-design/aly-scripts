@@ -286,6 +286,12 @@
    "asset": "USTECm",
    "added": "2026-12-26",
    "why": "batch 27 Dec (early 26 Dec, idea S9713 on 30m): 2-year luck checks (all 4 quarters +) + 5 years +51R (5/6 yrs), medium ~3-4h"
+  },
+  {
+   "name": "S9431-Impulse-Gold-Asia",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "batch 28 Dec (started 26 Dec evening, idea S9722 on 30m): 2-year luck checks + 5 years +25R, slow ~3-4h"
   }
  ],
  "keep": [
