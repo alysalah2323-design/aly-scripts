@@ -268,6 +268,18 @@
    "asset": "XAUUSDm",
    "added": "2026-12-26",
    "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h"
+  },
+  {
+   "name": "S9428-Chand-USTEC-Europe",
+   "asset": "USTECm",
+   "added": "2026-12-26",
+   "why": "batch 27 Dec (early 26 Dec, idea S9704): 2-year luck checks + 5 years +9R, slow ~7h"
+  },
+  {
+   "name": "S9429-RSIRegime-BTC-Europe",
+   "asset": "BTCUSDm",
+   "added": "2026-12-26",
+   "why": "batch 27 Dec (early 26 Dec, idea S9718): 2-year luck checks + 5 years +17R, ~4h"
   }
  ],
  "keep": [
