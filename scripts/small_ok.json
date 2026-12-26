@@ -280,6 +280,12 @@
    "asset": "BTCUSDm",
    "added": "2026-12-26",
    "why": "batch 27 Dec (early 26 Dec, idea S9718): 2-year luck checks + 5 years +17R, ~4h"
+  },
+  {
+   "name": "S9430-TKCross-USTEC-Europe",
+   "asset": "USTECm",
+   "added": "2026-12-26",
+   "why": "batch 27 Dec (early 26 Dec, idea S9713 on 30m): 2-year luck checks (all 4 quarters +) + 5 years +51R (5/6 yrs), medium ~3-4h"
   }
  ],
  "keep": [
