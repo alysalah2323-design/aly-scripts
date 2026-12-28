@@ -304,6 +304,24 @@
    "asset": "JP225m",
    "added": "2026-12-27",
    "why": "batch 28 Dec (factory S9709 on 1h, stop 0.5x): 2-year luck checks + 5 years +45R 5/6 years, medium ~3h"
+  },
+  {
+   "name": "S9434-BOS-Gold-Day",
+   "asset": "XAUUSDm",
+   "added": "2026-12-28",
+   "why": "batch 29 Dec (factory S9726 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +85R 5/6 years, slow ~4h"
+  },
+  {
+   "name": "S9435-MACDPull-Gold-Evening",
+   "asset": "XAUUSDm",
+   "added": "2026-12-28",
+   "why": "batch 29 Dec (factory S9707 on 1h, stop 0.6x, 16-24): 2-year luck checks (all 4 quarters +) + 5 years +26R 5/6 years, medium ~4h"
+  },
+  {
+   "name": "S9436-Donch-JP225-Day",
+   "asset": "JP225m",
+   "added": "2026-12-28",
+   "why": "batch 29 Dec (factory S9706 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +41R 5/6 years, medium ~2h (weakest: year 1 ~0, stop 0.6 ~0)"
   }
  ],
  "keep": [
