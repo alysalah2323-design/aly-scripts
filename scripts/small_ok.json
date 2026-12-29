@@ -350,6 +350,24 @@
    "asset": "XAUUSDm",
    "added": "2026-12-29",
    "why": "batch 30 Dec: 2y n64 0.6/wk avg+0.38R +24R; Exness 6y +31R 4/6 yrs + (2025 +12, 2026 +10); 2h 02-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9441-DevPOC-US30-Evening",
+   "asset": "US30m",
+   "added": "2026-12-29",
+   "why": "non-gold batch: 2y n54 0.9/wk avg+0.45R +24R; Exness 6y +57R every year +; 30m 16-20 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9442-RSIRegime-BTC-Morning",
+   "asset": "BTCUSDm",
+   "added": "2026-12-29",
+   "why": "non-gold batch: 2y n160 1.5/wk avg+0.33R +53R; Exness 6y +37R 4/6 yrs (2025 +17, 2026 +34); 30m 08-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9443-TKCross-US30-Evening",
+   "asset": "US30m",
+   "added": "2026-12-29",
+   "why": "non-gold batch: 2y n68 1.1/wk avg+0.36R +25R; Exness 6y +22R 5/6 yrs; 30m 16-20 Cairo, TP3, hold 240"
   }
  ],
  "keep": [
