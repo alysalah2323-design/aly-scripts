@@ -310,7 +310,8 @@
    "name": "S9423-TDPull-Gold-Slow",
    "asset": "XAUUSDm",
    "added": "2026-12-24",
-   "why": "gold recent-years trial (Aly 24 Dec): 2-year luck checks pass, 2024-26 all +, full 5y -14R -> BIG ONLY, not small_ok"
+   "why": "gold recent-years trial (Aly 24 Dec): 2-year luck checks pass, 2024-26 all +, full 5y -14R -> BIG ONLY, not small_ok | 29 Dec: re-test on Exness own 5y data (today's spread): 5y +14R, 4 of 6 years + -> passes, small_ok + fast",
+   "proof": "fast"
   },
   {
    "name": "S9424-TDPull-DE30-Slow",
