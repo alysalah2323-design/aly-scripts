@@ -417,6 +417,27 @@
    "added": "2026-12-29",
    "why": "Exness 5y (today's spread) +19R every year >=0, avg +0.34R, ~1 trade/month (RARE, Aly ok 29 Dec), bot data 11 trades +4.8R; 30m 09-12 Cairo, TP3, hold 480",
    "proof": "fast"
+  },
+  {
+   "name": "S9438-DevPOC-Gold-2h",
+   "asset": "XAUUSDm",
+   "added": "2026-12-29",
+   "why": "batch 30 Dec: 2y n139 1.3/wk avg+0.22R +30R; Exness 6y +46R 4/6 yrs + (2025 +20, 2026 +16); 2h 02-12 Cairo, TP3, hold 480",
+   "proof": "fast"
+  },
+  {
+   "name": "S9439-InsideDay-Gold-2h",
+   "asset": "XAUUSDm",
+   "added": "2026-12-29",
+   "why": "batch 30 Dec: 2y n82 0.8/wk avg+0.42R +34R; Exness 6y +27R 4/6 yrs + (2025 +23, 2026 +9); 2h 02-12 Cairo, TP3, hold 480",
+   "proof": "fast"
+  },
+  {
+   "name": "S9440-MACDPull-Gold-2h",
+   "asset": "XAUUSDm",
+   "added": "2026-12-29",
+   "why": "batch 30 Dec: 2y n64 0.6/wk avg+0.38R +24R; Exness 6y +31R 4/6 yrs + (2025 +12, 2026 +10); 2h 02-12 Cairo, TP3, hold 480",
+   "proof": "fast"
   }
  ]
 }
