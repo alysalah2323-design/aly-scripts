@@ -402,6 +402,13 @@
    "added": "2026-12-28",
    "why": "batch 29 Dec (factory S9706 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +41R 5/6 years, medium ~2h (weakest: year 1 ~0, stop 0.6 ~0)",
    "proof": "fast"
+  },
+  {
+   "name": "S136-KST-BTC-4h",
+   "asset": "BTCUSDm",
+   "added": "2026-12-29",
+   "proof": "fast",
+   "why": "29 Dec (Aly: speed up BIG->SMALL): already in small_ok; 2y engine +12R (+0.13R), 5y +11R 4/6 years -> fast proof (4 trades). BIG live 5 trades +0.54R"
   }
  ]
 }
