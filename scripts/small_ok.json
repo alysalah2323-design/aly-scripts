@@ -327,6 +327,11 @@
    "name": "S9423-TDPull-Gold-Slow",
    "asset": "XAUUSDm",
    "why": "29 Dec: passed 2y + Exness 5y (+14R, 4/6 years +)"
+  },
+  {
+   "name": "S9437-VA80-US500-Morning",
+   "asset": "US500m",
+   "why": "29 Dec: 2y bot data + Exness 5y passed (rare, ~1/month)"
   }
  ],
  "keep": [

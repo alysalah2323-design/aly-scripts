@@ -410,6 +410,13 @@
    "added": "2026-12-29",
    "proof": "fast",
    "why": "29 Dec (Aly: speed up BIG->SMALL): already in small_ok; 2y engine +12R (+0.13R), 5y +11R 4/6 years -> fast proof (4 trades). BIG live 5 trades +0.54R"
+  },
+  {
+   "name": "S9437-VA80-US500-Morning",
+   "asset": "US500m",
+   "added": "2026-12-29",
+   "why": "Exness 5y (today's spread) +19R every year >=0, avg +0.34R, ~1 trade/month (RARE, Aly ok 29 Dec), bot data 11 trades +4.8R; 30m 09-12 Cairo, TP3, hold 480",
+   "proof": "fast"
   }
  ]
 }
