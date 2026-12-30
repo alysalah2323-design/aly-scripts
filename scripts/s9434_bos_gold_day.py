@@ -10,6 +10,7 @@ import s9700_slowlib as X
 NAME = "S9434-BOS-Gold-Day"
 TF_MIN = 60
 TP_R = 3.0
+SL_ATR = 1.0   # 30 Dec fix: the bots\' adapter reads SL_ATR before sl_series (missing = every signal errored); the stop still comes from sl_series
 MAX_HOLD_MIN = 480
 H0, H1 = 8, 20
 K = 0.4

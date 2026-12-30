@@ -10,6 +10,7 @@ import s9700_slowlib as X
 NAME = "S9426-RSIRegime-Gold-PM"
 TF_MIN = 60
 TP_R = 3.0
+SL_ATR = 1.0   # 30 Dec fix: the bots\' adapter reads SL_ATR before sl_series (missing = every signal errored); the stop still comes from sl_series
 MAX_HOLD_MIN = 480
 ARGS = (14, 20, 1.0)
 H0, H1 = 14, 24

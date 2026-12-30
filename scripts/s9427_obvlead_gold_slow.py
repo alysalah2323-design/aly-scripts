@@ -10,6 +10,7 @@ import s9700_slowlib as X
 NAME = "S9427-OBVLead-Gold-Slow"
 TF_MIN = 60
 TP_R = 2.0
+SL_ATR = 1.0   # 30 Dec fix: the bots\' adapter reads SL_ATR before sl_series (missing = every signal errored); the stop still comes from sl_series
 MAX_HOLD_MIN = 480
 ARGS = (50, 0.5, 1.25)
 H0, H1 = 0, 24
