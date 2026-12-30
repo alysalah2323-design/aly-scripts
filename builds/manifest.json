@@ -1,0 +1,16 @@
+{
+ "note": "Read by Desktop\\UPDATER\\updater.py on the VPS every 10 min. New sha256 = install that build (backup + restart + 3-min health check, rollback if it dies). SMALL only with approved: true. A changed 'restart' value restarts that bot.",
+ "BIG": {
+  "restart": "r0"
+ },
+ "SMALL": {
+  "restart": "r0",
+  "approved": false
+ },
+ "PAPER": {
+  "version": "30DEC_B",
+  "sha256": "864e275bc4a266223e521aafc4e1610f5be8ccf43074d63c31a1373324167f14",
+  "path": "builds/PAPER/paper_bot.py",
+  "restart": "r0"
+ }
+}
