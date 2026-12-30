@@ -362,6 +362,24 @@
    "asset": "US30m",
    "added": "2026-12-29",
    "why": "non-gold batch: 2y n68 1.1/wk avg+0.36R +25R; Exness 6y +22R 5/6 yrs; 30m 16-20 Cairo, TP3, hold 240"
+  },
+  {
+   "name": "S9444-MACDPull-BTC-Evening",
+   "asset": "BTCUSDm",
+   "added": "2026-12-30",
+   "why": "non-gold batch: 2y n228 2.1/wk avg+0.135R +31R; Exness 6y +31R 4/6 yrs (2025 +11, 2026 +17); 30m 16-20 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9445-ImpulsePull-US30-Morning",
+   "asset": "US30m",
+   "added": "2026-12-30",
+   "why": "non-gold batch: 2y n40 0.7/wk avg+0.65R +26R; Exness 6y +21R 4/6 yrs (2025 +2, 2026 +22); 30m 00-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9446-VPBreakVol-BTC-Morning",
+   "asset": "BTCUSDm",
+   "added": "2026-12-30",
+   "why": "non-gold batch: 2y n55 0.5/wk avg+0.37R +20R; Exness 6y +19R, 2024-26 all +; 1h 02-12 Cairo, TP1.5, hold 480"
   }
  ],
  "keep": [
