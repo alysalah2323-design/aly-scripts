@@ -317,8 +317,7 @@
    "name": "S9424-TDPull-DE30-Slow",
    "asset": "DE30m",
    "added": "2026-12-24",
-   "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h",
-   "proof": "fast"
+   "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h | 30 Dec: Exness 6y -2R (2023 -38R) -> fast proof removed, out of small_ok; live 0/4"
   },
   {
    "name": "S9425-MACDPull-Gold-Night",
