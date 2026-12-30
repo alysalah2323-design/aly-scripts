@@ -380,6 +380,18 @@
    "asset": "BTCUSDm",
    "added": "2026-12-30",
    "why": "non-gold batch: 2y n55 0.5/wk avg+0.37R +20R; Exness 6y +19R, 2024-26 all +; 1h 02-12 Cairo, TP1.5, hold 480"
+  },
+  {
+   "name": "S9447-VPBreakVol-JP225-Asia",
+   "asset": "JP225m",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n192 3.0/wk avg+0.13R +26R; Exness 6y +52R 4/6 yrs (2026 +30); 15m 00-08 Cairo, TP3, hold 240"
+  },
+  {
+   "name": "S9448-RSIRegime-US30-Asia",
+   "asset": "US30m",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n130 2.1/wk avg+0.17R +22R; Exness 6y +24R 4/6 yrs (2026 +31); 15m 00-08 Cairo, TP3, hold 240"
   }
  ],
  "keep": [
