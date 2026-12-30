@@ -493,6 +493,13 @@
    "added": "2026-12-31",
    "why": "non-gold batch (2+/wk rule): 2y n130 2.1/wk avg+0.17R +22R; Exness 6y +24R 4/6 yrs (2026 +31); 15m 00-08 Cairo, TP3, hold 240",
    "proof": "fast"
+  },
+  {
+   "name": "S9449-DevPOC-US30-SmallHours",
+   "asset": "US30m",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n224 3.5/wk avg+0.08R +18R; Exness 6y +21R 4/6 yrs (2025 +18, 2026 +12); 1h 00-12 + 16-20 Cairo, TP3, hold 480",
+   "proof": "fast"
   }
  ]
 }
