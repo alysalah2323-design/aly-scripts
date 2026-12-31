@@ -1,426 +1,426 @@
 {
-  "note": "SMALL bot (v18f+) takes a BIG-proven script only if it is listed here (2-year test passed). 'keep' = in SMALL before 17 Dec, allowed (Aly 17 Dec: the brain judges them).",
-  "items": [
-    {
-      "name": "S101-Gaussian-BTC-1h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S102-ZLSMA-BTC-2h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S103-McGinley-US30-15m",
-      "asset": "US30m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S136-KST-BTC-4h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S152-RVI-BTC-2h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S162-MLSuperTrend-15m",
-      "asset": "JP225m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S165-VolSTAI-10m",
-      "asset": "JP225m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S165-VolSTAI-Gold-10m",
-      "asset": "XAUUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S170-BBBreakoutOsc-10m",
-      "asset": "JP225m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S184-ADXBreakout-Gold-1h",
-      "asset": "XAUUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S190-STRSI-BTC-2h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S193-HoffmanIRB-1h",
-      "asset": "USTECm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S196-Ichimoku-JP-15m",
-      "asset": "JP225m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S310-IBS-BTC-1h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S401-Strategy001-BTC-45m",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S428-TrendTrigger-BTC-1h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S68-SupertrendBreak-10m",
-      "asset": "JP225m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S801-MomExplosion-US30-15m",
-      "asset": "US30m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S807-FanBlast-JP225-10m",
-      "asset": "JP225m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S88-STC-DE-2h",
-      "asset": "DE30m",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S8845-KeltnerMomo-H4",
-      "asset": "XAUUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S916-NYMAStop-Gold-15m",
-      "asset": "XAUUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S96-TrendMagic-1h",
-      "asset": "USTECm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S97-MavilimW-USTEC-1h",
-      "asset": "USTECm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S99-HullSuite-BTC-2h",
-      "asset": "BTCUSDm",
-      "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-    },
-    {
-      "name": "S8841-VPBreakPD-H4",
-      "asset": "XAUUSDm",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8842-PDHLBreakDay-H2",
-      "asset": "US30m",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8843-DonchDay80-H4",
-      "asset": "JP225m",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8844-ORB-US30-H2",
-      "asset": "BTCUSDm",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8846-TrendDayPull-H4",
-      "asset": "USTECm",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8851-IBSGold-2h-H4",
-      "asset": "XAUUSDm",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8852-KSTGold-1h-H4",
-      "asset": "XAUUSDm",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8853-KeltnerJP-2h-H4",
-      "asset": "JP225m",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8854-KeltnerUS30-1h-H4",
-      "asset": "US30m",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S8855-MavWGold-H4",
-      "asset": "XAUUSDm",
-      "why": "tested.json (weekly batch 2-year test)"
-    },
-    {
-      "name": "S9409-DonchVol-Gold-Morning",
-      "asset": "XAUUSDm",
-      "why": "daily batch 2-year test"
-    },
-    {
-      "name": "S9410-PDHL-Gold-Asia",
-      "asset": "XAUUSDm",
-      "why": "daily batch 2-year test"
-    },
-    {
-      "name": "S9412-IBS-BTC-H1",
-      "asset": "BTCUSDm",
-      "why": "daily batch 2-year test | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9413-Squeeze-JP225-Day",
-      "asset": "JP225m",
-      "why": "daily batch 2-year test"
-    },
-    {
-      "name": "S9415-Simple-USTEC-Asia",
-      "asset": "USTECm",
-      "added": "2026-12-22",
-      "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +45R (5 of 6 years +), slow 8h"
-    },
-    {
-      "name": "S9416-TrendRunner-USTEC",
-      "asset": "USTECm",
-      "added": "2026-12-22",
-      "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +11R (4 of 6 years +), medium 4h"
-    },
-    {
-      "name": "S9417-DE30Lead-USTEC",
-      "asset": "USTECm",
-      "added": "2026-12-22",
-      "why": "Aly idea 22 Dec (Germany leads Nasdaq): 5 years +93R bot-like, picked on 2021-23 still + 2024-26, slow 6h"
-    },
-    {
-      "name": "S9418-InsideBar-JP225-H1",
-      "asset": "JP225m",
-      "added": "2026-12-23",
-      "why": "S19-InsideBar fixed (Aly 23 Dec, Loss reasons): 1h candles, 02-08 Cairo, TP 2R; 2-year +9.5/+6.8R, 5 years +32R (4 of 6 years +), ~4h trades",
-      "replaces": "S19-InsideBar"
-    },
-    {
-      "name": "S9419-KST-Gold-H1",
-      "asset": "XAUUSDm",
-      "added": "2026-12-23",
-      "why": "daily batch 23 Dec (JP225/US30 dry -> gold): 2-year luck checks + 5 years +11R, slow 8h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9420-IBS-Gold-H1",
-      "asset": "XAUUSDm",
-      "added": "2026-12-23",
-      "why": "daily batch 23 Dec: 2-year luck checks + 5 years +7R, medium 4h"
-    },
-    {
-      "name": "S9421-IBS-Gold-Slow",
-      "asset": "XAUUSDm",
-      "added": "2026-12-23",
-      "why": "daily batch 23 Dec: 2-year luck checks + 5 years +8R (4 of 6 years +), slow 8h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9425-MACDPull-Gold-Night",
-      "asset": "XAUUSDm",
-      "added": "2026-12-26",
-      "why": "daily batch 26 Dec (gold day 3, idea from weekly factory S9708): 2-year luck checks + 5 years +21R (5/6 yrs), medium ~4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9426-RSIRegime-Gold-PM",
-      "asset": "XAUUSDm",
-      "added": "2026-12-26",
-      "why": "daily batch 26 Dec (gold day 3, idea S9718): 2-year luck checks + 5 years +32R, slow ~4-5h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9427-OBVLead-Gold-Slow",
-      "asset": "XAUUSDm",
-      "added": "2026-12-26",
-      "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h"
-    },
-    {
-      "name": "S9428-Chand-USTEC-Europe",
-      "asset": "USTECm",
-      "added": "2026-12-26",
-      "why": "batch 27 Dec (early 26 Dec, idea S9704): 2-year luck checks + 5 years +9R, slow ~7h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9429-RSIRegime-BTC-Europe",
-      "asset": "BTCUSDm",
-      "added": "2026-12-26",
-      "why": "batch 27 Dec (early 26 Dec, idea S9718): 2-year luck checks + 5 years +17R, ~4h"
-    },
-    {
-      "name": "S9430-TKCross-USTEC-Europe",
-      "asset": "USTECm",
-      "added": "2026-12-26",
-      "why": "batch 27 Dec (early 26 Dec, idea S9713 on 30m): 2-year luck checks (all 4 quarters +) + 5 years +51R (5/6 yrs), medium ~3-4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9431-Impulse-Gold-Asia",
-      "asset": "XAUUSDm",
-      "added": "2026-12-26",
-      "why": "batch 28 Dec (started 26 Dec evening, idea S9722 on 30m): 2-year luck checks + 5 years +25R, slow ~3-4h"
-    },
-    {
-      "name": "S9432-STHA-USTEC-Evening",
-      "asset": "USTECm",
-      "added": "2026-12-27",
-      "why": "batch 28 Dec (factory S9701 on 1h, stop 0.5x): 2-year luck checks + 5 years +47R 6/6 years, medium ~3-4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9433-Ribbon-JP225-Asia",
-      "asset": "JP225m",
-      "added": "2026-12-27",
-      "why": "batch 28 Dec (factory S9709 on 1h, stop 0.5x): 2-year luck checks + 5 years +45R 5/6 years, medium ~3h"
-    },
-    {
-      "name": "S9434-BOS-Gold-Day",
-      "asset": "XAUUSDm",
-      "added": "2026-12-28",
-      "why": "batch 29 Dec (factory S9726 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +85R 5/6 years, slow ~4h"
-    },
-    {
-      "name": "S9435-MACDPull-Gold-Evening",
-      "asset": "XAUUSDm",
-      "added": "2026-12-28",
-      "why": "batch 29 Dec (factory S9707 on 1h, stop 0.6x, 16-24): 2-year luck checks (all 4 quarters +) + 5 years +26R 5/6 years, medium ~4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9436-Donch-JP225-Day",
-      "asset": "JP225m",
-      "added": "2026-12-28",
-      "why": "batch 29 Dec (factory S9706 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +41R 5/6 years, medium ~2h (weakest: year 1 ~0, stop 0.6 ~0) | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9423-TDPull-Gold-Slow",
-      "asset": "XAUUSDm",
-      "why": "29 Dec: passed 2y + Exness 5y (+14R, 4/6 years +) | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-      "all_hours": true
-    },
-    {
-      "name": "S9437-VA80-US500-Morning",
-      "asset": "US500m",
-      "why": "29 Dec: 2y bot data + Exness 5y passed (rare, ~1/month)"
-    },
-    {
-      "name": "S9438-DevPOC-Gold-2h",
-      "asset": "XAUUSDm",
-      "added": "2026-12-29",
-      "why": "batch 30 Dec: 2y n139 1.3/wk avg+0.22R +30R; Exness 6y +46R 4/6 yrs + (2025 +20, 2026 +16); 2h 02-12 Cairo, TP3, hold 480"
-    },
-    {
-      "name": "S9439-InsideDay-Gold-2h",
-      "asset": "XAUUSDm",
-      "added": "2026-12-29",
-      "why": "batch 30 Dec: 2y n82 0.8/wk avg+0.42R +34R; Exness 6y +27R 4/6 yrs + (2025 +23, 2026 +9); 2h 02-12 Cairo, TP3, hold 480"
-    },
-    {
-      "name": "S9440-MACDPull-Gold-2h",
-      "asset": "XAUUSDm",
-      "added": "2026-12-29",
-      "why": "batch 30 Dec: 2y n64 0.6/wk avg+0.38R +24R; Exness 6y +31R 4/6 yrs + (2025 +12, 2026 +10); 2h 02-12 Cairo, TP3, hold 480"
-    },
-    {
-      "name": "S9441-DevPOC-US30-Evening",
-      "asset": "US30m",
-      "added": "2026-12-29",
-      "why": "non-gold batch: 2y n54 0.9/wk avg+0.45R +24R; Exness 6y +57R every year +; 30m 16-20 Cairo, TP3, hold 480"
-    },
-    {
-      "name": "S9442-RSIRegime-BTC-Morning",
-      "asset": "BTCUSDm",
-      "added": "2026-12-29",
-      "why": "non-gold batch: 2y n160 1.5/wk avg+0.33R +53R; Exness 6y +37R 4/6 yrs (2025 +17, 2026 +34); 30m 08-12 Cairo, TP3, hold 480"
-    },
-    {
-      "name": "S9443-TKCross-US30-Evening",
-      "asset": "US30m",
-      "added": "2026-12-29",
-      "why": "non-gold batch: 2y n68 1.1/wk avg+0.36R +25R; Exness 6y +22R 5/6 yrs; 30m 16-20 Cairo, TP3, hold 240"
-    },
-    {
-      "name": "S9444-MACDPull-BTC-Evening",
-      "asset": "BTCUSDm",
-      "added": "2026-12-30",
-      "why": "non-gold batch: 2y n228 2.1/wk avg+0.135R +31R; Exness 6y +31R 4/6 yrs (2025 +11, 2026 +17); 30m 16-20 Cairo, TP3, hold 480"
-    },
-    {
-      "name": "S9445-ImpulsePull-US30-Morning",
-      "asset": "US30m",
-      "added": "2026-12-30",
-      "why": "non-gold batch: 2y n40 0.7/wk avg+0.65R +26R; Exness 6y +21R 4/6 yrs (2025 +2, 2026 +22); 30m 00-12 Cairo, TP3, hold 480"
-    },
-    {
-      "name": "S9446-VPBreakVol-BTC-Morning",
-      "asset": "BTCUSDm",
-      "added": "2026-12-30",
-      "why": "non-gold batch: 2y n55 0.5/wk avg+0.37R +20R; Exness 6y +19R, 2024-26 all +; 1h 02-12 Cairo, TP1.5, hold 480"
-    },
-    {
-      "name": "S9447-VPBreakVol-JP225-Asia",
-      "asset": "JP225m",
-      "added": "2026-12-31",
-      "why": "non-gold batch (2+/wk rule): 2y n192 3.0/wk avg+0.13R +26R; Exness 6y +52R 4/6 yrs (2026 +30); 15m 00-08 Cairo, TP3, hold 240"
-    },
-    {
-      "name": "S9448-RSIRegime-US30-Asia",
-      "asset": "US30m",
-      "added": "2026-12-31",
-      "why": "non-gold batch (2+/wk rule): 2y n130 2.1/wk avg+0.17R +22R; Exness 6y +24R 4/6 yrs (2026 +31); 15m 00-08 Cairo, TP3, hold 240"
-    },
-    {
-      "name": "S9449-DevPOC-US30-SmallHours",
-      "asset": "US30m",
-      "added": "2026-12-31",
-      "why": "non-gold batch (2+/wk rule): 2y n224 3.5/wk avg+0.08R +18R; Exness 6y +21R 4/6 yrs (2025 +18, 2026 +12); 1h 00-12 + 16-20 Cairo, TP3, hold 480"
-    }
-  ],
-  "keep": [
-    {
-      "name": "S25-Explosion-Gold",
-      "asset": "XAUUSDm"
-    },
-    {
-      "name": "S34-Explosion-TP2",
-      "asset": "USTECm"
-    },
-    {
-      "name": "S51-Keltner-15m",
-      "asset": "JP225m"
-    },
-    {
-      "name": "S188-MLMI-10m",
-      "asset": "XAUUSDm"
-    }
-  ]
+ "note": "SMALL bot (v18f+) takes a BIG-proven script only if it is listed here (2-year test passed). 'keep' = in SMALL before 17 Dec, allowed (Aly 17 Dec: the brain judges them).",
+ "items": [
+  {
+   "name": "S101-Gaussian-BTC-1h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S102-ZLSMA-BTC-2h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S103-McGinley-US30-15m",
+   "asset": "US30m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S136-KST-BTC-4h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S152-RVI-BTC-2h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S162-MLSuperTrend-15m",
+   "asset": "JP225m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S165-VolSTAI-10m",
+   "asset": "JP225m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S165-VolSTAI-Gold-10m",
+   "asset": "XAUUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S170-BBBreakoutOsc-10m",
+   "asset": "JP225m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S184-ADXBreakout-Gold-1h",
+   "asset": "XAUUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S190-STRSI-BTC-2h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S193-HoffmanIRB-1h",
+   "asset": "USTECm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S196-Ichimoku-JP-15m",
+   "asset": "JP225m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S310-IBS-BTC-1h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S401-Strategy001-BTC-45m",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S428-TrendTrigger-BTC-1h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S68-SupertrendBreak-10m",
+   "asset": "JP225m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S801-MomExplosion-US30-15m",
+   "asset": "US30m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S807-FanBlast-JP225-10m",
+   "asset": "JP225m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S88-STC-DE-2h",
+   "asset": "DE30m",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S8845-KeltnerMomo-H4",
+   "asset": "XAUUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S916-NYMAStop-Gold-15m",
+   "asset": "XAUUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S96-TrendMagic-1h",
+   "asset": "USTECm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S97-MavilimW-USTEC-1h",
+   "asset": "USTECm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S99-HullSuite-BTC-2h",
+   "asset": "BTCUSDm",
+   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
+  },
+  {
+   "name": "S8841-VPBreakPD-H4",
+   "asset": "XAUUSDm",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8842-PDHLBreakDay-H2",
+   "asset": "US30m",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8843-DonchDay80-H4",
+   "asset": "JP225m",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8844-ORB-US30-H2",
+   "asset": "BTCUSDm",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8846-TrendDayPull-H4",
+   "asset": "USTECm",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8851-IBSGold-2h-H4",
+   "asset": "XAUUSDm",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8852-KSTGold-1h-H4",
+   "asset": "XAUUSDm",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8853-KeltnerJP-2h-H4",
+   "asset": "JP225m",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8854-KeltnerUS30-1h-H4",
+   "asset": "US30m",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S8855-MavWGold-H4",
+   "asset": "XAUUSDm",
+   "why": "tested.json (weekly batch 2-year test)"
+  },
+  {
+   "name": "S9409-DonchVol-Gold-Morning",
+   "asset": "XAUUSDm",
+   "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9410-PDHL-Gold-Asia",
+   "asset": "XAUUSDm",
+   "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9412-IBS-BTC-H1",
+   "asset": "BTCUSDm",
+   "why": "daily batch 2-year test | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9413-Squeeze-JP225-Day",
+   "asset": "JP225m",
+   "why": "daily batch 2-year test"
+  },
+  {
+   "name": "S9415-Simple-USTEC-Asia",
+   "asset": "USTECm",
+   "added": "2026-12-22",
+   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +45R (5 of 6 years +), slow 8h"
+  },
+  {
+   "name": "S9416-TrendRunner-USTEC",
+   "asset": "USTECm",
+   "added": "2026-12-22",
+   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +11R (4 of 6 years +), medium 4h"
+  },
+  {
+   "name": "S9417-DE30Lead-USTEC",
+   "asset": "USTECm",
+   "added": "2026-12-22",
+   "why": "Aly idea 22 Dec (Germany leads Nasdaq): 5 years +93R bot-like, picked on 2021-23 still + 2024-26, slow 6h"
+  },
+  {
+   "name": "S9418-InsideBar-JP225-H1",
+   "asset": "JP225m",
+   "added": "2026-12-23",
+   "why": "S19-InsideBar fixed (Aly 23 Dec, Loss reasons): 1h candles, 02-08 Cairo, TP 2R; 2-year +9.5/+6.8R, 5 years +32R (4 of 6 years +), ~4h trades",
+   "replaces": "S19-InsideBar"
+  },
+  {
+   "name": "S9419-KST-Gold-H1",
+   "asset": "XAUUSDm",
+   "added": "2026-12-23",
+   "why": "daily batch 23 Dec (JP225/US30 dry -> gold): 2-year luck checks + 5 years +11R, slow 8h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9420-IBS-Gold-H1",
+   "asset": "XAUUSDm",
+   "added": "2026-12-23",
+   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +7R, medium 4h"
+  },
+  {
+   "name": "S9421-IBS-Gold-Slow",
+   "asset": "XAUUSDm",
+   "added": "2026-12-23",
+   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +8R (4 of 6 years +), slow 8h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9425-MACDPull-Gold-Night",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "daily batch 26 Dec (gold day 3, idea from weekly factory S9708): 2-year luck checks + 5 years +21R (5/6 yrs), medium ~4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9426-RSIRegime-Gold-PM",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "daily batch 26 Dec (gold day 3, idea S9718): 2-year luck checks + 5 years +32R, slow ~4-5h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9427-OBVLead-Gold-Slow",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h"
+  },
+  {
+   "name": "S9428-Chand-USTEC-Europe",
+   "asset": "USTECm",
+   "added": "2026-12-26",
+   "why": "batch 27 Dec (early 26 Dec, idea S9704): 2-year luck checks + 5 years +9R, slow ~7h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9429-RSIRegime-BTC-Europe",
+   "asset": "BTCUSDm",
+   "added": "2026-12-26",
+   "why": "batch 27 Dec (early 26 Dec, idea S9718): 2-year luck checks + 5 years +17R, ~4h"
+  },
+  {
+   "name": "S9430-TKCross-USTEC-Europe",
+   "asset": "USTECm",
+   "added": "2026-12-26",
+   "why": "batch 27 Dec (early 26 Dec, idea S9713 on 30m): 2-year luck checks (all 4 quarters +) + 5 years +51R (5/6 yrs), medium ~3-4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9431-Impulse-Gold-Asia",
+   "asset": "XAUUSDm",
+   "added": "2026-12-26",
+   "why": "batch 28 Dec (started 26 Dec evening, idea S9722 on 30m): 2-year luck checks + 5 years +25R, slow ~3-4h"
+  },
+  {
+   "name": "S9432-STHA-USTEC-Evening",
+   "asset": "USTECm",
+   "added": "2026-12-27",
+   "why": "batch 28 Dec (factory S9701 on 1h, stop 0.5x): 2-year luck checks + 5 years +47R 6/6 years, medium ~3-4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9433-Ribbon-JP225-Asia",
+   "asset": "JP225m",
+   "added": "2026-12-27",
+   "why": "batch 28 Dec (factory S9709 on 1h, stop 0.5x): 2-year luck checks + 5 years +45R 5/6 years, medium ~3h"
+  },
+  {
+   "name": "S9434-BOS-Gold-Day",
+   "asset": "XAUUSDm",
+   "added": "2026-12-28",
+   "why": "batch 29 Dec (factory S9726 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +85R 5/6 years, slow ~4h"
+  },
+  {
+   "name": "S9435-MACDPull-Gold-Evening",
+   "asset": "XAUUSDm",
+   "added": "2026-12-28",
+   "why": "batch 29 Dec (factory S9707 on 1h, stop 0.6x, 16-24): 2-year luck checks (all 4 quarters +) + 5 years +26R 5/6 years, medium ~4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9436-Donch-JP225-Day",
+   "asset": "JP225m",
+   "added": "2026-12-28",
+   "why": "batch 29 Dec (factory S9706 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +41R 5/6 years, medium ~2h (weakest: year 1 ~0, stop 0.6 ~0) | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9423-TDPull-Gold-Slow",
+   "asset": "XAUUSDm",
+   "why": "29 Dec: passed 2y + Exness 5y (+14R, 4/6 years +) | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
+   "all_hours": true
+  },
+  {
+   "name": "S9437-VA80-US500-Morning",
+   "asset": "US500m",
+   "why": "29 Dec: 2y bot data + Exness 5y passed (rare, ~1/month)"
+  },
+  {
+   "name": "S9438-DevPOC-Gold-2h",
+   "asset": "XAUUSDm",
+   "added": "2026-12-29",
+   "why": "batch 30 Dec: 2y n139 1.3/wk avg+0.22R +30R; Exness 6y +46R 4/6 yrs + (2025 +20, 2026 +16); 2h 02-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9439-InsideDay-Gold-2h",
+   "asset": "XAUUSDm",
+   "added": "2026-12-29",
+   "why": "batch 30 Dec: 2y n82 0.8/wk avg+0.42R +34R; Exness 6y +27R 4/6 yrs + (2025 +23, 2026 +9); 2h 02-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9440-MACDPull-Gold-2h",
+   "asset": "XAUUSDm",
+   "added": "2026-12-29",
+   "why": "batch 30 Dec: 2y n64 0.6/wk avg+0.38R +24R; Exness 6y +31R 4/6 yrs + (2025 +12, 2026 +10); 2h 02-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9441-DevPOC-US30-Evening",
+   "asset": "US30m",
+   "added": "2026-12-29",
+   "why": "non-gold batch: 2y n54 0.9/wk avg+0.45R +24R; Exness 6y +57R every year +; 30m 16-20 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9442-RSIRegime-BTC-Morning",
+   "asset": "BTCUSDm",
+   "added": "2026-12-29",
+   "why": "non-gold batch: 2y n160 1.5/wk avg+0.33R +53R; Exness 6y +37R 4/6 yrs (2025 +17, 2026 +34); 30m 08-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9443-TKCross-US30-Evening",
+   "asset": "US30m",
+   "added": "2026-12-29",
+   "why": "non-gold batch: 2y n68 1.1/wk avg+0.36R +25R; Exness 6y +22R 5/6 yrs; 30m 16-20 Cairo, TP3, hold 240"
+  },
+  {
+   "name": "S9444-MACDPull-BTC-Evening",
+   "asset": "BTCUSDm",
+   "added": "2026-12-30",
+   "why": "non-gold batch: 2y n228 2.1/wk avg+0.135R +31R; Exness 6y +31R 4/6 yrs (2025 +11, 2026 +17); 30m 16-20 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9445-ImpulsePull-US30-Morning",
+   "asset": "US30m",
+   "added": "2026-12-30",
+   "why": "non-gold batch: 2y n40 0.7/wk avg+0.65R +26R; Exness 6y +21R 4/6 yrs (2025 +2, 2026 +22); 30m 00-12 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9446-VPBreakVol-BTC-Morning",
+   "asset": "BTCUSDm",
+   "added": "2026-12-30",
+   "why": "non-gold batch: 2y n55 0.5/wk avg+0.37R +20R; Exness 6y +19R, 2024-26 all +; 1h 02-12 Cairo, TP1.5, hold 480"
+  },
+  {
+   "name": "S9447-VPBreakVol-JP225-Asia",
+   "asset": "JP225m",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n192 3.0/wk avg+0.13R +26R; Exness 6y +52R 4/6 yrs (2026 +30); 15m 00-08 Cairo, TP3, hold 240"
+  },
+  {
+   "name": "S9448-RSIRegime-US30-Asia",
+   "asset": "US30m",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n130 2.1/wk avg+0.17R +22R; Exness 6y +24R 4/6 yrs (2026 +31); 15m 00-08 Cairo, TP3, hold 240"
+  },
+  {
+   "name": "S9449-DevPOC-US30-SmallHours",
+   "asset": "US30m",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n224 3.5/wk avg+0.08R +18R; Exness 6y +21R 4/6 yrs (2025 +18, 2026 +12); 1h 00-12 + 16-20 Cairo, TP3, hold 480"
+  }
+ ],
+ "keep": [
+  {
+   "name": "S25-Explosion-Gold",
+   "asset": "XAUUSDm"
+  },
+  {
+   "name": "S34-Explosion-TP2",
+   "asset": "USTECm"
+  },
+  {
+   "name": "S51-Keltner-15m",
+   "asset": "JP225m"
+  },
+  {
+   "name": "S188-MLMI-10m",
+   "asset": "XAUUSDm"
+  }
+ ]
 }
