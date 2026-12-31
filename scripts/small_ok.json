@@ -403,6 +403,12 @@
    "asset": "US30m",
    "added": "2026-12-31",
    "why": "non-gold batch (2+/wk rule): 2y n224 3.5/wk avg+0.08R +18R; Exness 6y +21R 4/6 yrs (2025 +18, 2026 +12); 1h 00-12 + 16-20 Cairo, TP3, hold 480"
+  },
+  {
+   "name": "S9450-DIPOC-USTEC-Evening",
+   "asset": "USTECm",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n161 2.6/wk avg+0.18R +29R; Exness 6y +91R all 6 yrs +; 30m 16-20 Cairo, DI-cross OR POC pullback, TP3, hold 480"
   }
  ],
  "keep": [
