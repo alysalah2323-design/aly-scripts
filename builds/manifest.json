@@ -7,8 +7,8 @@
   "restart": "r0"
  },
  "SMALL": {
-  "version": "31DEC_E",
-  "sha256": "40d68854a762bbd1bf73316297decde4556c831c2aba634a0953493406656890",
+  "version": "31DEC_F",
+  "sha256": "134085c1e05ac327e558cf76fb1730ce4614af3df0eef6dd4d089e47acaa576d",
   "path": "builds/SMALL/bot.py",
   "restart": "r0",
   "approved": true
