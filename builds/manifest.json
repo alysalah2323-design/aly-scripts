@@ -14,8 +14,8 @@
   "approved": true
  },
  "PAPER": {
-  "version": "30DEC_B",
-  "sha256": "864e275bc4a266223e521aafc4e1610f5be8ccf43074d63c31a1373324167f14",
+  "version": "31DEC_A",
+  "sha256": "0d9efb05fe1c6427926607b862a2e2cd698fd2863de4da742d0565b71896a1b5",
   "path": "builds/PAPER/paper_bot.py",
   "restart": "r0"
  }

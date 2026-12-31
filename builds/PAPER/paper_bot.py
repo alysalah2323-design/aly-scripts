@@ -1,4 +1,4 @@
-# paper_bot.py - BOT_PAPER v1z (2026-12-30, 30DEC_B): = v1y + 2-year-tested scripts go to the bots on THEIR OWN candles (TF_MIN:
+# paper_bot.py - BOT_PAPER v2a (no secrets in code) - v1z (2026-12-30, 30DEC_B): = v1y + 2-year-tested scripts go to the bots on THEIR OWN candles (TF_MIN:
 #   30m -> M30, 1h -> H1, 2h -> H2, 4h -> H4) instead of always M15 - the 2-year/6-year tests use TF_MIN. Old graduates.json items
 #   of tested scripts are corrected at start and every fast-lane round (fix_grad_tf). Mirrors / untested paper winners keep M15.
 # paper_bot.py - BOT_PAPER v1y (2026-12-29, 29DEC_A): = v1x + US500m in ASSETS (for the S9437 VA80 US500 script, tested_big fast lane).
@@ -147,7 +147,16 @@ MAX_SIGNAL_AGE = 420          # a 15m candle is used up to 7 minutes after it cl
 SLOW_SEC = 1.0                                         # v1f: CPU seconds on the 2nd run (was 0.5 s clock)
 LOOKAHEAD = ("F7050", "F7051", "F7052", "F7042", "F7170", "F7033", "F7501", "F7507")   # all checked 14 Nov: they use future data
 MONDAY_BAD = {2, 3, 8, 9, 12, 20, 22}
-SHEET_SECRET = "aly-bot-2026"
+def _secret(key):
+    """31DEC_A: the sheet secret lives only on the VPS (Desktop\\SHARED\\secrets.json, made by make_secrets.py) - no secrets in code."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "SHARED", "secrets.json"), encoding="utf-8") as f:
+            return str(json.load(f).get(key, "") or "")
+    except Exception:
+        return ""
+
+
+SHEET_SECRET = _secret("SHEET_SECRET")
 SAVE_EVERY_SEC = 120
 SHEET_MIN_TRADES, SHEET_MAX_ROWS = 10, 300             # v1j: light Google sheet
 BASE_WORD = "always"                                    # v1k: baseline (yardstick) scripts - never promoted
@@ -1512,7 +1521,7 @@ def main():
     acc = mt5.account_info()
     print("Low priority (real bots first): " + ("ON" if low_priority() else "not available")
           + " | click-freeze off: " + ("ON" if no_click_freeze() else "not available"))
-    print(f"BOT_PAPER v1z (tested scripts on their own candles) - v1y (+ US500m) - v1w (+ small_ok.json for SMALL) - v1v (untested promotion OFF - only 2-year-tested scripts go to BIG) - v1u (tested_big.json -> BIG bot fast lane; untested winners promoted again: {UNTESTED_TRADES} trades on {UNTESTED_DAYS}+ days, avg >= +{UNTESTED_AVG}R) - v1t (FAST LANE: 2-year-tested scripts go to the main bot at once) - v1s (only 2-year-tested scripts can be promoted - tested.json) - v1r (promotion judged with 0.1R extra cost per paper trade) - v1q (harder promotion: 30 trades, not one-way) - v1p (promotions carry their average trade length) - v1o - SCRIPT TOURNAMENT (paper only, NO orders). Prices from MT5 account {acc.login}.")
+    print(f"BOT_PAPER v2a (no secrets in code) - v1z (tested scripts on their own candles) - v1y (+ US500m) - v1w (+ small_ok.json for SMALL) - v1v (untested promotion OFF - only 2-year-tested scripts go to BIG) - v1u (tested_big.json -> BIG bot fast lane; untested winners promoted again: {UNTESTED_TRADES} trades on {UNTESTED_DAYS}+ days, avg >= +{UNTESTED_AVG}R) - v1t (FAST LANE: 2-year-tested scripts go to the main bot at once) - v1s (only 2-year-tested scripts can be promoted - tested.json) - v1r (promotion judged with 0.1R extra cost per paper trade) - v1q (harder promotion: 30 trades, not one-way) - v1p (promotions carry their average trade length) - v1o - SCRIPT TOURNAMENT (paper only, NO orders). Prices from MT5 account {acc.login}.")
     if not os.path.isdir(LIB_DIR):
         print(f"STOP: script library not found: {LIB_DIR}")
         input("Press Enter to close...")
