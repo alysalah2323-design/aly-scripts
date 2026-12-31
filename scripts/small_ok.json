@@ -7,63 +7,13 @@
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
   },
   {
-   "name": "S102-ZLSMA-BTC-2h",
-   "asset": "BTCUSDm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S103-McGinley-US30-15m",
-   "asset": "US30m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
    "name": "S136-KST-BTC-4h",
    "asset": "BTCUSDm",
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
   },
   {
-   "name": "S152-RVI-BTC-2h",
-   "asset": "BTCUSDm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S162-MLSuperTrend-15m",
-   "asset": "JP225m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S165-VolSTAI-10m",
-   "asset": "JP225m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S165-VolSTAI-Gold-10m",
-   "asset": "XAUUSDm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S170-BBBreakoutOsc-10m",
-   "asset": "JP225m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S184-ADXBreakout-Gold-1h",
-   "asset": "XAUUSDm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
    "name": "S190-STRSI-BTC-2h",
    "asset": "BTCUSDm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S193-HoffmanIRB-1h",
-   "asset": "USTECm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S196-Ichimoku-JP-15m",
-   "asset": "JP225m",
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
   },
   {
@@ -77,33 +27,8 @@
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
   },
   {
-   "name": "S428-TrendTrigger-BTC-1h",
-   "asset": "BTCUSDm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S68-SupertrendBreak-10m",
-   "asset": "JP225m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S801-MomExplosion-US30-15m",
-   "asset": "US30m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S807-FanBlast-JP225-10m",
-   "asset": "JP225m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
    "name": "S88-STC-DE-2h",
    "asset": "DE30m",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S8845-KeltnerMomo-H4",
-   "asset": "XAUUSDm",
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
   },
   {
@@ -115,66 +40,6 @@
    "name": "S96-TrendMagic-1h",
    "asset": "USTECm",
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S97-MavilimW-USTEC-1h",
-   "asset": "USTECm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S99-HullSuite-BTC-2h",
-   "asset": "BTCUSDm",
-   "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
-  },
-  {
-   "name": "S8841-VPBreakPD-H4",
-   "asset": "XAUUSDm",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8842-PDHLBreakDay-H2",
-   "asset": "US30m",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8843-DonchDay80-H4",
-   "asset": "JP225m",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8844-ORB-US30-H2",
-   "asset": "BTCUSDm",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8846-TrendDayPull-H4",
-   "asset": "USTECm",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8851-IBSGold-2h-H4",
-   "asset": "XAUUSDm",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8852-KSTGold-1h-H4",
-   "asset": "XAUUSDm",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8853-KeltnerJP-2h-H4",
-   "asset": "JP225m",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8854-KeltnerUS30-1h-H4",
-   "asset": "US30m",
-   "why": "tested.json (weekly batch 2-year test)"
-  },
-  {
-   "name": "S8855-MavWGold-H4",
-   "asset": "XAUUSDm",
-   "why": "tested.json (weekly batch 2-year test)"
   },
   {
    "name": "S9409-DonchVol-Gold-Morning",
