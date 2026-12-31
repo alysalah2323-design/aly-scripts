@@ -409,6 +409,12 @@
    "asset": "USTECm",
    "added": "2026-12-31",
    "why": "non-gold batch (2+/wk rule): 2y n161 2.6/wk avg+0.18R +29R; Exness 6y +91R all 6 yrs +; 30m 16-20 Cairo, DI-cross OR POC pullback, TP3, hold 480"
+  },
+  {
+   "name": "S9451-OBVVP-DE30-Morning",
+   "asset": "DE30m",
+   "added": "2026-12-31",
+   "why": "non-gold batch (2+/wk rule): 2y n170 2.7/wk avg+0.15R +26R; Exness 6y +80R 5/6 yrs (2025 +41, 2026 +19); 15m 10-12 Cairo, OBV lead OR VP breakout, TP3, hold 480"
   }
  ],
  "keep": [
