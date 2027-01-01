@@ -42,11 +42,6 @@
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
   },
   {
-   "name": "S9409-DonchVol-Gold-Morning",
-   "asset": "XAUUSDm",
-   "why": "daily batch 2-year test"
-  },
-  {
    "name": "S9410-PDHL-Gold-Asia",
    "asset": "XAUUSDm",
    "why": "daily batch 2-year test"
@@ -56,11 +51,6 @@
    "asset": "BTCUSDm",
    "why": "daily batch 2-year test | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
    "all_hours": true
-  },
-  {
-   "name": "S9413-Squeeze-JP225-Day",
-   "asset": "JP225m",
-   "why": "daily batch 2-year test"
   },
   {
    "name": "S9415-Simple-USTEC-Asia",
@@ -122,23 +112,11 @@
    "all_hours": true
   },
   {
-   "name": "S9427-OBVLead-Gold-Slow",
-   "asset": "XAUUSDm",
-   "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h"
-  },
-  {
    "name": "S9428-Chand-USTEC-Europe",
    "asset": "USTECm",
    "added": "2026-12-26",
    "why": "batch 27 Dec (early 26 Dec, idea S9704): 2-year luck checks + 5 years +9R, slow ~7h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
    "all_hours": true
-  },
-  {
-   "name": "S9429-RSIRegime-BTC-Europe",
-   "asset": "BTCUSDm",
-   "added": "2026-12-26",
-   "why": "batch 27 Dec (early 26 Dec, idea S9718): 2-year luck checks + 5 years +17R, ~4h"
   },
   {
    "name": "S9430-TKCross-USTEC-Europe",

@@ -1,8 +1,8 @@
 {
  "note": "Read by Desktop\\UPDATER\\updater.py on the VPS every 10 min. New sha256 = install that build (backup + restart + 3-min health check, rollback if it dies). SMALL only with approved: true. A changed 'restart' value restarts that bot.",
  "BIG": {
-  "version": "31DEC_H",
-  "sha256": "4fd231506e5f28fa1d9ec823129d007fda4104f9c1178239cc173697db355946",
+  "version": "01JAN_A",
+  "sha256": "940dbeddd7fdacb759d420137c957f842dd665bc043aeb3a70d32a63e9fa7534",
   "path": "builds/BIG/bot.py",
   "restart": "r0"
  },

@@ -182,18 +182,6 @@
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
   },
   {
-   "name": "S9406-KMomo-USTEC-Asia",
-   "asset": "USTECm",
-   "added": "2026-12-16",
-   "why": "daily batch 16 Dec: FAST (~75 min), 6/week, avg +0.11R, both halves +, luck checks passed"
-  },
-  {
-   "name": "S9407-VPBreak-BTC",
-   "asset": "BTCUSDm",
-   "added": "2026-12-16",
-   "why": "daily batch 16 Dec: MEDIUM (~3.5 h), 5/week, avg +0.10R, both years +, luck checks passed"
-  },
-  {
    "name": "S9403-ALY-MTF-Medium",
    "asset": "EURUSDm",
    "added": "2026-12-15",
@@ -224,12 +212,6 @@
    "why": "MTF bag (Aly 15 Dec): BIG only, own -200$ day limit"
   },
   {
-   "name": "S9409-DonchVol-Gold-Morning",
-   "asset": "XAUUSDm",
-   "added": "2026-12-17",
-   "why": "daily batch 17 Dec: MEDIUM (~45 min, max 2h), 2.2/week, avg +0.14R, win 49%, both halves +, luck checks passed"
-  },
-  {
    "name": "S9410-PDHL-Gold-Asia",
    "asset": "XAUUSDm",
    "added": "2026-12-17",
@@ -241,13 +223,6 @@
    "asset": "BTCUSDm",
    "added": "2026-12-18",
    "why": "daily batch 18 Dec: LONG (max 4h, typical ~4h), 2.7/week, avg +0.12R, win 48%, both halves +, luck checks passed, 5-year +3.9R (weak: 3 of 6 years +)",
-   "proof": "fast"
-  },
-  {
-   "name": "S9413-Squeeze-JP225-Day",
-   "asset": "JP225m",
-   "added": "2026-12-18",
-   "why": "daily batch 18 Dec: MEDIUM (max 2h, 02-14 Cairo), 3.1/week, avg +0.11R, win 52%, both halves +, luck checks passed, 5-year +26.9R",
    "proof": "fast"
   },
   {
@@ -300,24 +275,11 @@
    "proof": "fast"
   },
   {
-   "name": "S9422-IBS-USTEC-Slow",
-   "asset": "USTECm",
-   "added": "2026-12-24",
-   "why": "daily batch 24 Dec (gold/BTC dry on 5 years): 2-year luck checks + 5 years +5R, trades ~2.8h, hold 8h",
-   "proof": "fast"
-  },
-  {
    "name": "S9423-TDPull-Gold-Slow",
    "asset": "XAUUSDm",
    "added": "2026-12-24",
    "why": "gold recent-years trial (Aly 24 Dec): 2-year luck checks pass, 2024-26 all +, full 5y -14R -> BIG ONLY, not small_ok | 29 Dec: re-test on Exness own 5y data (today's spread): 5y +14R, 4 of 6 years + -> passes, small_ok + fast",
    "proof": "fast"
-  },
-  {
-   "name": "S9424-TDPull-DE30-Slow",
-   "asset": "DE30m",
-   "added": "2026-12-24",
-   "why": "daily batch 24 Dec (3rd, gold/BTC dry): 2-year luck checks + 5 years +16R, slow ~5h | 30 Dec: Exness 6y -2R (2023 -38R) -> fast proof removed, out of small_ok; live 0/4"
   },
   {
    "name": "S9425-MACDPull-Gold-Night",
@@ -334,24 +296,10 @@
    "proof": "fast"
   },
   {
-   "name": "S9427-OBVLead-Gold-Slow",
-   "asset": "XAUUSDm",
-   "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea S9714): 2-year luck checks + 5 years +19R, slow ~5.5h",
-   "proof": "fast"
-  },
-  {
    "name": "S9428-Chand-USTEC-Europe",
    "asset": "USTECm",
    "added": "2026-12-26",
    "why": "batch 27 Dec (early 26 Dec, idea S9704): 2-year luck checks + 5 years +9R, slow ~7h",
-   "proof": "fast"
-  },
-  {
-   "name": "S9429-RSIRegime-BTC-Europe",
-   "asset": "BTCUSDm",
-   "added": "2026-12-26",
-   "why": "batch 27 Dec (early 26 Dec, idea S9718): 2-year luck checks + 5 years +17R, ~4h",
    "proof": "fast"
   },
   {
