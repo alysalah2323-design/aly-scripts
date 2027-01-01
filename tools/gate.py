@@ -46,7 +46,8 @@ for it in items:
             if not (np.isfinite(sl) and sl>0): why.append("stop size not valid")
         if hrs and out/len(hrs)>0.2: why.append(f"{out}/{len(hrs)} signals in SMALL closed hours")
         new=it.get("added","")>="2026-12-31"
-        if new and wk<2: why.append(f"only {wk:.1f} signals/week (rule: 2+)")
+        # Aly's rule (31 Dec): at least 2 trades/week ON THE 2-YEAR TEST (in SMALL hours) - counted from the 2y simulation below
+        wk2=None
         # 01JAN (Aly: "no more going backwards"): Exness 2-year AND 6-year must both be positive, 6y also after -0.05R/trade,
         # run exactly like the bot (ATR14*SL_ATR or own sl_series, TP_R, MAX_HOLD_MIN). Same harness as the 31 Dec audit.
         res={}
@@ -58,13 +59,16 @@ for it in items:
                 own2=np.asarray(mod.sl_series(d2),float); a2=np.where(np.isfinite(own2)&(own2>0),own2,a2)
             tr=B.simulate(s2,bb,m1,a2,1.0,float(getattr(mod,"TP_R",1.0)),"BTC" in a,getattr(mod,"MAX_HOLD_MIN",None))
             res[cname]=[t[2] for t in tr]
+            if cname=="cache_live": wk2=len(tr)/max(1.0,(int(bb["time"][-1])-int(bb["time"][0]))/604800)
         B.CACHE="/home/claude/DATA/cache_live"
+        if new and wk2 is not None and wk2<2: why.append(f"only {wk2:.1f} trades/week on the 2-year test (rule: 2+)")
+        if wk<1: why.append(f"only {wk:.1f} signals/week in the last 120 days")
         y2,y6=sum(res["cache_live"]),sum(res["cache_ex5y_nowsp"]); y6c=y6-0.05*len(res["cache_ex5y_nowsp"])
         if y2<=0: why.append(f"2-year {y2:+.1f}R")
         if y6<=0: why.append(f"Exness 6-year {y6:+.1f}R")
         elif y6c<=0: why.append(f"Exness 6-year {y6:+.1f}R but {y6c:+.1f}R after cost (weak)")
         tag="FAIL" if why else "PASS"; bad+=bool(why)
-        print(f"{tag} {nm:34s} {a:8s} {TFS[tf]} {wk:4.1f}/wk last120d  2y {y2:+.1f}R  6y {y6:+.1f}R (cost {y6c:+.1f})  {'; '.join(why)}")
+        print(f"{tag} {nm:34s} {a:8s} {TFS[tf]} {wk:4.1f}/wk last120d {wk2:.1f}/wk 2y  2y {y2:+.1f}R  6y {y6:+.1f}R (cost {y6c:+.1f})  {'; '.join(why)}")
     except Exception as e:
         bad+=1; print(f"FAIL {nm:34s} {a:8s} ERROR {str(e)[:90]}")
 print(f"\nchecked {n}, failed {bad}"); print("GATE PASS" if bad==0 and n>0 else "GATE FAIL")
