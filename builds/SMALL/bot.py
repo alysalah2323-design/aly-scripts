@@ -1,4 +1,5 @@
 # re-push 01JAN_B2 (1 Jan 23:29): same code as 01JAN_B, new sha so the UPDATER picks it up again
+# bot.py - BOT_GROUP v19e (2027-01-02, 02JAN_A, Aly 00:38): the 53 BIG REMOVED_31DEC pairs + S96/S401/S88/S916 off for good here too (the TRIAL could trade them).
 # bot.py - BOT_GROUP v19b (2026-12-31, 31DEC_G): = v19a + WIN30 ladder OFF for good (Aly 31 Dec 21:51 - cancelled; BIG RULES sheet -5.5$ on 20).
 # bot.py - BOT_GROUP v19a (2026-12-31, 31DEC_F): = v18z + MKTAG same-way part: 75%+ of the same-way trades losing (was: ALL) -> no trade
 #   (Aly 31 Dec 21:24: one late winner among many losers should not let SMALL in; 2-year test: 75-99% losing case is rare, n2 avg -0.05R).
@@ -1396,6 +1397,65 @@ TRIAL_OFF_NUM = {("S9416", "USTECM"), ("S9418", "JP225M"), ("S9425", "XAUUSDM"),
                  ("S9439", "XAUUSDM"), ("S9444", "BTCUSDM"), ("S9447", "JP225M"), ("S9450", "USTECM"), ("S9453", "USTECM"), ("S9454", "USTECM")}   # 01JAN_B: off for good (unseen data)
 
 
+SMALL_OFF_EXACT = {   # 02JAN_A (Aly 2 Jan 00:38): off for good here, exact name + asset - BIG REMOVED_31DEC (failed the 6-year test / losing sentiment)
+                     #   (BIG only marked them off on their next signal, so the TRIAL could still trade them here) + 4 that lose in BIG AND fail the strict 2y/6y test.
+    ("S101-Gaussian-15m", "JP225m"),
+    ("S1012-Sentiment-BTCUSD-15m", "BTCUSDm"),
+    ("S103-McGinley-US30-15m", "US30m"),
+    ("S1032-SentWith-BTCUSD-15m", "BTCUSDm"),
+    ("S1042-FearGreed-USTEC-15m", "USTECm"),
+    ("S1051-FLSent-US30-15m", "US30m"),
+    ("S152-RVI-DE-2h", "DE30m"),
+    ("S152-RVI-MIRROR-BTCUSD-P15", "BTCUSDm"),
+    ("S165-VolSTAI-Gold-10m", "XAUUSDm"),
+    ("S170-BBBreakoutOsc-10m", "JP225m"),
+    ("S174-TRAMA-15m", "BTCUSDm"),
+    ("S184-ADXBreakout-Gold-1h", "XAUUSDm"),
+    ("S188-MLMI-10m", "XAUUSDm"),
+    ("S192-cRSI-BTC-4h", "BTCUSDm"),
+    ("S196-Ichimoku-JP-15m", "JP225m"),
+    ("S305-VWAPPullback-EU-15m", "EURUSDm"),
+    ("S428-TrendTrigger-BTC-1h", "BTCUSDm"),
+    ("S429-TrendCont-DE-45m", "DE30m"),
+    ("S436-RSIDirectional", "US30m"),
+    ("S438-ReversalSignals-BTC-2h", "BTCUSDm"),
+    ("S68-SupertrendBreak-10m", "JP225m"),
+    ("S801-MomExplosion-US30-15m", "US30m"),
+    ("S8803-VPFade-PrevDay-tp1.5-XAGUSD-P15", "XAGUSDm"),
+    ("S8841-VPBreakPD-H4-XAUUSD-P15", "XAUUSDm"),
+    ("S8843-DonchDay80-H4-JP225-P15", "JP225m"),
+    ("S8844-ORB-US30-H2-BTCUSD-P15", "BTCUSDm"),
+    ("S8845-KeltnerMomo-H4-XAUUSD-P15", "XAUUSDm"),
+    ("S8846-TrendDayPull-H4-USTEC-P15", "USTECm"),
+    ("S8853-KeltnerJP-2h-H4-JP225-P15", "JP225m"),
+    ("S8854-KeltnerUS30-1h-H4-US30-P15", "US30m"),
+    ("S8855-MavWGold-H4-XAUUSD-P15", "XAUUSDm"),
+    ("S9012-FastRSITREND-4-T15-XAUUSD-P15", "XAUUSDm"),
+    ("S9022-FastBBBRK-2-T15-MIRROR-BTCUSD-P15", "BTCUSDm"),
+    ("S9039-FastCCI-3-T15-MIRROR-XAUUSD-P15", "XAUUSDm"),
+    ("S9041-FastWILLR-1-T15-MIRROR-USTEC-P15", "USTECm"),
+    ("S9042-FastWILLR-2-T15-MIRROR-USTEC-P15", "USTECm"),
+    ("S9062-FastTHREE-3-T15-XAGUSD-P15", "XAGUSDm"),
+    ("S935-ORBSpy-BTC-15m", "BTCUSDm"),
+    ("S9368-BDG-S8620-US30", "US30m"),
+    ("S9369-BDG-S8620-USTEC", "USTECm"),
+    ("S9371-BDG-S8620-JP225", "JP225m"),
+    ("S9376-BDG-S196-JP225", "JP225m"),
+    ("S9377-BDG-S96-USTEC", "USTECm"),
+    ("S9406-KMomo-USTEC-Asia-USTEC-P15", "USTECm"),
+    ("S9407-VPBreak-BTC-BTCUSD-P15", "BTCUSDm"),
+    ("S9409-DonchVol-Gold-Morning-XAUUSD-P15", "XAUUSDm"),
+    ("S9413-Squeeze-JP225-Day-JP225-P15", "JP225m"),
+    ("S9422-IBS-USTEC-Slow-USTEC-P15", "USTECm"),
+    ("S9424-TDPull-DE30-Slow-DE30-P15", "DE30m"),
+    ("S9427-OBVLead-Gold-Slow-XAUUSD-P15", "XAUUSDm"),
+    ("S9429-RSIRegime-BTC-Europe-BTCUSD-P15", "BTCUSDm"),
+    ("S97-MavilimW-USTEC-1h", "USTECm"),
+    ("S99-HullSuite-BTC-2h", "BTCUSDm"),
+    ("S96-TrendMagic-1h", "USTECm"), ("S401-Strategy001-BTC-45m", "BTCUSDm"), ("S88-STC-DE-2h", "DE30m"), ("S916-NYMAStop-Gold-15m", "XAUUSDm"),
+}
+
+
 def trial_all():
     """01JAN_B: True until TRIAL_ALL_UNTIL (Cairo date)."""
     try:
@@ -1406,7 +1466,8 @@ def trial_all():
 
 def trial_off(name, sym):
     """01JAN_B: the 12 scripts that lose on the unseen 2016-2020 data never trade here."""
-    return (str(name).split("-")[0].upper(), str(sym).upper()) in TRIAL_OFF_NUM
+    return ((str(name).split("-")[0].upper(), str(sym).upper()) in TRIAL_OFF_NUM
+            or (str(name), str(sym)) in SMALL_OFF_EXACT)       # 02JAN_A
 GRAD_NEW_X, GRAD_NEW_TRADES = 0.5, 8
 GRAD_SESSIONS = [(0, 9), (9, 15), (15, 23), (23, 24)]      # v42: Cairo sessions ASIA / LONDON / US / LATE           # first 8 real trades of a promoted script: half lot
 
@@ -4248,7 +4309,7 @@ def main():
     brain_load()                           # v39
     BRAIN["start_ts"] = start_ts
     orderflow.start()            # v11: Coinbase BTC trades for S61-S63 (runs in the background)
-    print(f"BOT_GROUP SMALL BOT v19d (TRIAL: all BIG scripts here until 1 Mar) v19c (MARKET TURNED rule) v19b (WIN30 off) v19a (MKTAG: 75%+ same-way losing -> stop) v18z (MKTAG against only winning BIG trades) v18y (spread rule 5%) v18x (no secrets in code) v18w (HOURS PASS: all_hours scripts trade 12-16 / 20-24 too) v18v (IMMUNE off) v18u (week +100$/month +400$ per 1000$ target stop) v18t (bad day after 5 losers, was 6) v18s (no Monday hour block) v18r (gold S25 + S188 skip IMMUNE) v18q (MKTAG losing check counts this asset too) v18p (OPPOSITE/DAYDIR/CHOP/AFTERNEWS/SOFT20/ASSET3 always ON) v18o (comment shows the real target) v18n (MKTAG: no trade against the BIG bot's open trades) v18m (LOCK stop at 95% of target) v18l (fixed scripts replace the old ones) v18k (own paper verdict sticks) v18j (no guards, ASSET3, HOT2) v18i (guards stop Friday 14:00) v18h (PROTECT GOOD DAY: +20$ per 1000$ then back to half -> close all) v18g (BIG bad day = shadow only here, own bad day still stops) v18f (2-year test needed to join) v18e (RUBBER follows BIG) v18d (lot follows BIG) v18c (midnight bad-day fix) v18b (sheet shows WAIT BIG) v18 (only BIG-proven scripts, bad day from BIG, guards follow BIG, IMMUNE/CROWD80/AFTER16/BRAKE follow BIG, phone message per trade) v17z (11 scripts own stop/target from the 2-year test) v17y (rules DAYDIR/CHOP/OPPOSITE/AFTERNEWS/ASIAIDX/SOFT20/WIN30 follow the BIG bot's rules brain; gold/BTC min lot max 1.5x risk; FORCE_REAL full lot) v17x (2-year-tested scripts from tested.json join here at once, full lot) v17w (10 winning short scripts from the BIG bot back here at full lot: S09, S25 gold, S993, S1055, S1057, S1058, S1062, S1063 silver, S1064, S9065) v17v (NIGHT: no new trades 20:00-24:00 Cairo, guards too; open trades keep running) v17u (ONE day limit: normal scripts + guards together, then everything closes) v17t (F7034 guards S9373-S9375 removed: their signal repaints) v17s (guards exit at their own target/stop, no LOCK) v17r (LOT CAP 2x, lotcap.csv) v17q (F7033 guards replaced by the fast F7034 copy + slow scripts skipped, sheets/news in the background, wakes 0.5 s after each minute closes, slow-round note, QuickEdit off) v17p (12 bad-day guards) v17o (8 bad-day guards, +2 on US30) v17n (Sunday BTC: 4 scripts without hours 06-21) v17m (BAD-DAY GUARDS after 6 losers, half lot) v17l (slow scripts 1.5x after 10 trades +0.40R, same as main) v17k (selected team: 48 tested scripts, untested ones back when proven in main) v17j (DAY5 off, loss budget off, comeback 20 paper/7 days/+0.10R max 1 a week) v17i (spread rule > 3.4% of ATR + comeback on 3+ days, same as main) v17h (lot follows the account balance; WIN ladder 2x after +30$ / 3x after +60$, same as main) v17g (S19 InsideBar JP225 to paper by hand; index trades except USTEC 00-06 Cairo half lot) v17f (WIN30: 1.5x lot once today closed >= +30$) v17e (screen shows lot/$ at TP/SL) v17d (paper promotions join only after proving themselves in the main BOT) v17c (LOCK: at the target the stop moves to +half and the trade runs to 2x + day limit -40$ close all) v17b (BTC Sunday only 06:00-21:00 Cairo + signals to RULES sheet) v17 (every refused trade + would-win/lose + $ saved -> separate RULES sheet) v16 (no new trade while a trade in the other direction is open on the same asset) v15 (back-and-forth day block for 20m-2h scripts + half lot after -20$ closed today) v14 (no new trades 5h after US CPI / NFP / FOMC + 30m-2h scripts no trade against today's move + paper-promoted silver scripts allowed) v12 (silver OFF; no new trades 12:00-16:00 Cairo; FAST brain: 5 trades avg < -0.3R -> paper) v11 (news: no new trades 60 min before / 60 after + SHADOW close-before-news + SHADOW after-news; max 1 sentiment open; no Always/Random graduates) v10 (promoted scripts keep their history on restart) v9 (+ SHADOW +60$ day target, paper note only) v8 (shared brain with BOT: OFF in both, main-BOT winners join here) (second account) + paper graduates + BRAIN 2 (per script + asset, 8 trades, losers on paper, 1.5x winners, watch log, Telegram): DAY LOSS LIMIT -60$ for the whole bot, no profit target, only 12 winning sentiment scripts | DEMO TRADING mode (version 37 - 21 losing scripts removed (NZD/EURGBP/USDCAD out), 5 scripts 24h, + S165 gold, S34 JP225. v36: gold/JP225 day stops and gold max-3-open OFF (demo); no new trades 12-15 Cairo; S25 gold target 1:1; 15m signals up to 7 min late; CNN 35/65; + silver/oil/gold sentiment. Before: 3 losses in 60 min -> 2h pause; Random removed; Finlogix index sentiment (US30/USTEC/JP225/HK50); sentiment scripts on 15 assets (Myfxbook) + CNN Fear & Greed on US30/USTEC, against + with; Monday hours 02 03 08 09 12 20 22 off; S916 gold ORB, S959 gold Sandwich; 5 batch-8 scripts; Saturday off, Friday no new trades from 14:00 Cairo; gold/JP225/USTEC hours; JP225/gold day stop -20$, gold max 3 open, BTC 2-day limit). {len(SCRIPTS)} scripts, stops x{SL_MULT}. Cairo time now: "
+    print(f"BOT_GROUP SMALL BOT v19e (57 more off for good) v19d (TRIAL: all BIG scripts here until 1 Mar) v19c (MARKET TURNED rule) v19b (WIN30 off) v19a (MKTAG: 75%+ same-way losing -> stop) v18z (MKTAG against only winning BIG trades) v18y (spread rule 5%) v18x (no secrets in code) v18w (HOURS PASS: all_hours scripts trade 12-16 / 20-24 too) v18v (IMMUNE off) v18u (week +100$/month +400$ per 1000$ target stop) v18t (bad day after 5 losers, was 6) v18s (no Monday hour block) v18r (gold S25 + S188 skip IMMUNE) v18q (MKTAG losing check counts this asset too) v18p (OPPOSITE/DAYDIR/CHOP/AFTERNEWS/SOFT20/ASSET3 always ON) v18o (comment shows the real target) v18n (MKTAG: no trade against the BIG bot's open trades) v18m (LOCK stop at 95% of target) v18l (fixed scripts replace the old ones) v18k (own paper verdict sticks) v18j (no guards, ASSET3, HOT2) v18i (guards stop Friday 14:00) v18h (PROTECT GOOD DAY: +20$ per 1000$ then back to half -> close all) v18g (BIG bad day = shadow only here, own bad day still stops) v18f (2-year test needed to join) v18e (RUBBER follows BIG) v18d (lot follows BIG) v18c (midnight bad-day fix) v18b (sheet shows WAIT BIG) v18 (only BIG-proven scripts, bad day from BIG, guards follow BIG, IMMUNE/CROWD80/AFTER16/BRAKE follow BIG, phone message per trade) v17z (11 scripts own stop/target from the 2-year test) v17y (rules DAYDIR/CHOP/OPPOSITE/AFTERNEWS/ASIAIDX/SOFT20/WIN30 follow the BIG bot's rules brain; gold/BTC min lot max 1.5x risk; FORCE_REAL full lot) v17x (2-year-tested scripts from tested.json join here at once, full lot) v17w (10 winning short scripts from the BIG bot back here at full lot: S09, S25 gold, S993, S1055, S1057, S1058, S1062, S1063 silver, S1064, S9065) v17v (NIGHT: no new trades 20:00-24:00 Cairo, guards too; open trades keep running) v17u (ONE day limit: normal scripts + guards together, then everything closes) v17t (F7034 guards S9373-S9375 removed: their signal repaints) v17s (guards exit at their own target/stop, no LOCK) v17r (LOT CAP 2x, lotcap.csv) v17q (F7033 guards replaced by the fast F7034 copy + slow scripts skipped, sheets/news in the background, wakes 0.5 s after each minute closes, slow-round note, QuickEdit off) v17p (12 bad-day guards) v17o (8 bad-day guards, +2 on US30) v17n (Sunday BTC: 4 scripts without hours 06-21) v17m (BAD-DAY GUARDS after 6 losers, half lot) v17l (slow scripts 1.5x after 10 trades +0.40R, same as main) v17k (selected team: 48 tested scripts, untested ones back when proven in main) v17j (DAY5 off, loss budget off, comeback 20 paper/7 days/+0.10R max 1 a week) v17i (spread rule > 3.4% of ATR + comeback on 3+ days, same as main) v17h (lot follows the account balance; WIN ladder 2x after +30$ / 3x after +60$, same as main) v17g (S19 InsideBar JP225 to paper by hand; index trades except USTEC 00-06 Cairo half lot) v17f (WIN30: 1.5x lot once today closed >= +30$) v17e (screen shows lot/$ at TP/SL) v17d (paper promotions join only after proving themselves in the main BOT) v17c (LOCK: at the target the stop moves to +half and the trade runs to 2x + day limit -40$ close all) v17b (BTC Sunday only 06:00-21:00 Cairo + signals to RULES sheet) v17 (every refused trade + would-win/lose + $ saved -> separate RULES sheet) v16 (no new trade while a trade in the other direction is open on the same asset) v15 (back-and-forth day block for 20m-2h scripts + half lot after -20$ closed today) v14 (no new trades 5h after US CPI / NFP / FOMC + 30m-2h scripts no trade against today's move + paper-promoted silver scripts allowed) v12 (silver OFF; no new trades 12:00-16:00 Cairo; FAST brain: 5 trades avg < -0.3R -> paper) v11 (news: no new trades 60 min before / 60 after + SHADOW close-before-news + SHADOW after-news; max 1 sentiment open; no Always/Random graduates) v10 (promoted scripts keep their history on restart) v9 (+ SHADOW +60$ day target, paper note only) v8 (shared brain with BOT: OFF in both, main-BOT winners join here) (second account) + paper graduates + BRAIN 2 (per script + asset, 8 trades, losers on paper, 1.5x winners, watch log, Telegram): DAY LOSS LIMIT -60$ for the whole bot, no profit target, only 12 winning sentiment scripts | DEMO TRADING mode (version 37 - 21 losing scripts removed (NZD/EURGBP/USDCAD out), 5 scripts 24h, + S165 gold, S34 JP225. v36: gold/JP225 day stops and gold max-3-open OFF (demo); no new trades 12-15 Cairo; S25 gold target 1:1; 15m signals up to 7 min late; CNN 35/65; + silver/oil/gold sentiment. Before: 3 losses in 60 min -> 2h pause; Random removed; Finlogix index sentiment (US30/USTEC/JP225/HK50); sentiment scripts on 15 assets (Myfxbook) + CNN Fear & Greed on US30/USTEC, against + with; Monday hours 02 03 08 09 12 20 22 off; S916 gold ORB, S959 gold Sandwich; 5 batch-8 scripts; Saturday off, Friday no new trades from 14:00 Cairo; gold/JP225/USTEC hours; JP225/gold day stop -20$, gold max 3 open, BTC 2-day limit). {len(SCRIPTS)} scripts, stops x{SL_MULT}. Cairo time now: "
           f"{(datetime.now(CAIRO) if CAIRO is not None else datetime.now()):%H:%M} {'(zoneinfo)' if CAIRO is not None else '(computer clock - install tzdata)'}. "
           f"{'24 hours' if ALL_DAY else 'Hours 03-05 + 08-12 Cairo'} | "
           f"daily +-3% {'ON' if DAILY_LIMITS else 'OFF (demo)'} | $750 = {'stop' if FLOOR_STOPS else 'flag only (demo)'} | "
