@@ -1,3 +1,4 @@
+# re-push 01JAN_B2 (1 Jan 23:29): same code as 01JAN_B, new sha so the UPDATER picks it up again
 # bot.py - BOT_GROUP v19b (2026-12-31, 31DEC_G): = v19a + WIN30 ladder OFF for good (Aly 31 Dec 21:51 - cancelled; BIG RULES sheet -5.5$ on 20).
 # bot.py - BOT_GROUP v19a (2026-12-31, 31DEC_F): = v18z + MKTAG same-way part: 75%+ of the same-way trades losing (was: ALL) -> no trade
 #   (Aly 31 Dec 21:24: one late winner among many losers should not let SMALL in; 2-year test: 75-99% losing case is rare, n2 avg -0.05R).

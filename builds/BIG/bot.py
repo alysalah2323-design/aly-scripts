@@ -1,3 +1,4 @@
+# re-push 01JAN_B2 (1 Jan 23:29): same code as 01JAN_B, new sha so the UPDATER picks it up again
 # bot.py - BIG 52z35 (2026-12-31, 31DEC_F): = 52z34 + BOOST and WIN30 OFF for good (Aly 31 Dec 21:51 - cancelled rules). RULES sheet:
 #   BOOST 18 events -12.5$, WIN30 20 events -5.5$.
 # bot.py - BIG 52z34 (2026-12-31, 31DEC_E): = 52z33 + MKTAG like SMALL v19a (Aly 31 Dec 21:32): 'against' part only when at least half of
