@@ -42,17 +42,6 @@
    "why": "2-year re-test 17 Dec: both years +, 3 of 4 halves +, + without top 5, + with +0.05R cost"
   },
   {
-   "name": "S9410-PDHL-Gold-Asia",
-   "asset": "XAUUSDm",
-   "why": "daily batch 2-year test"
-  },
-  {
-   "name": "S9412-IBS-BTC-H1",
-   "asset": "BTCUSDm",
-   "why": "daily batch 2-year test | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
    "name": "S9415-Simple-USTEC-Asia",
    "asset": "USTECm",
    "added": "2026-12-22",
@@ -78,26 +67,6 @@
    "replaces": "S19-InsideBar"
   },
   {
-   "name": "S9419-KST-Gold-H1",
-   "asset": "XAUUSDm",
-   "added": "2026-12-23",
-   "why": "daily batch 23 Dec (JP225/US30 dry -> gold): 2-year luck checks + 5 years +11R, slow 8h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
-   "name": "S9420-IBS-Gold-H1",
-   "asset": "XAUUSDm",
-   "added": "2026-12-23",
-   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +7R, medium 4h"
-  },
-  {
-   "name": "S9421-IBS-Gold-Slow",
-   "asset": "XAUUSDm",
-   "added": "2026-12-23",
-   "why": "daily batch 23 Dec: 2-year luck checks + 5 years +8R (4 of 6 years +), slow 8h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
    "name": "S9425-MACDPull-Gold-Night",
    "asset": "XAUUSDm",
    "added": "2026-12-26",
@@ -119,19 +88,6 @@
    "all_hours": true
   },
   {
-   "name": "S9430-TKCross-USTEC-Europe",
-   "asset": "USTECm",
-   "added": "2026-12-26",
-   "why": "batch 27 Dec (early 26 Dec, idea S9713 on 30m): 2-year luck checks (all 4 quarters +) + 5 years +51R (5/6 yrs), medium ~3-4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
-   "name": "S9431-Impulse-Gold-Asia",
-   "asset": "XAUUSDm",
-   "added": "2026-12-26",
-   "why": "batch 28 Dec (started 26 Dec evening, idea S9722 on 30m): 2-year luck checks + 5 years +25R, slow ~3-4h"
-  },
-  {
    "name": "S9432-STHA-USTEC-Evening",
    "asset": "USTECm",
    "added": "2026-12-27",
@@ -143,32 +99,6 @@
    "asset": "JP225m",
    "added": "2026-12-27",
    "why": "batch 28 Dec (factory S9709 on 1h, stop 0.5x): 2-year luck checks + 5 years +45R 5/6 years, medium ~3h"
-  },
-  {
-   "name": "S9434-BOS-Gold-Day",
-   "asset": "XAUUSDm",
-   "added": "2026-12-28",
-   "why": "batch 29 Dec (factory S9726 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +85R 5/6 years, slow ~4h"
-  },
-  {
-   "name": "S9435-MACDPull-Gold-Evening",
-   "asset": "XAUUSDm",
-   "added": "2026-12-28",
-   "why": "batch 29 Dec (factory S9707 on 1h, stop 0.6x, 16-24): 2-year luck checks (all 4 quarters +) + 5 years +26R 5/6 years, medium ~4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
-   "name": "S9436-Donch-JP225-Day",
-   "asset": "JP225m",
-   "added": "2026-12-28",
-   "why": "batch 29 Dec (factory S9706 on 1h, stop 0.4x, 08-20): 2-year luck checks + 5 years +41R 5/6 years, medium ~2h (weakest: year 1 ~0, stop 0.6 ~0) | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
-   "name": "S9423-TDPull-Gold-Slow",
-   "asset": "XAUUSDm",
-   "why": "29 Dec: passed 2y + Exness 5y (+14R, 4/6 years +) | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
   },
   {
    "name": "S9437-VA80-US500-Morning",
@@ -234,18 +164,6 @@
    "asset": "JP225m",
    "added": "2026-12-31",
    "why": "non-gold batch (2+/wk rule): 2y n192 3.0/wk avg+0.13R +26R; Exness 6y +52R 4/6 yrs (2026 +30); 15m 00-08 Cairo, TP3, hold 240"
-  },
-  {
-   "name": "S9448-RSIRegime-US30-Asia",
-   "asset": "US30m",
-   "added": "2026-12-31",
-   "why": "non-gold batch (2+/wk rule): 2y n130 2.1/wk avg+0.17R +22R; Exness 6y +24R 4/6 yrs (2026 +31); 15m 00-08 Cairo, TP3, hold 240"
-  },
-  {
-   "name": "S9449-DevPOC-US30-SmallHours",
-   "asset": "US30m",
-   "added": "2026-12-31",
-   "why": "non-gold batch (2+/wk rule): 2y n224 3.5/wk avg+0.08R +18R; Exness 6y +21R 4/6 yrs (2025 +18, 2026 +12); 1h 00-12 + 16-20 Cairo, TP3, hold 480"
   },
   {
    "name": "S9450-DIPOC-USTEC-Evening",
