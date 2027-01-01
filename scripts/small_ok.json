@@ -181,6 +181,16 @@
    "name": "S9452-MomClose-BTC-Morning",
    "asset": "BTCUSDm",
    "why": "2-year + Exness 6-year after cost passed 1 Jan (1.6/wk exception, Aly OK)"
+  },
+  {
+   "name": "S9453-CCI-USTEC-Asia",
+   "asset": "USTECm",
+   "why": "2-year + Exness 6-year after cost passed 1 Jan"
+  },
+  {
+   "name": "S9454-DayFib-USTEC-Day",
+   "asset": "USTECm",
+   "why": "2-year + Exness 6-year after cost passed 1 Jan"
   }
  ],
  "keep": [

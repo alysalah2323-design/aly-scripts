@@ -469,6 +469,20 @@
    "added": "2027-01-01",
    "proof": "fast",
    "why": "1 Jan replacement, EXCEPTION OK'd by Aly 14:49 (1.6 trades/week): 2y +30.9R, Exness 6y +62.2R (+40R after cost), halves +, noTop5 +"
+  },
+  {
+   "name": "S9453-CCI-USTEC-Asia",
+   "asset": "USTECm",
+   "added": "2027-01-01",
+   "proof": "fast",
+   "why": "1 Jan replacement: 2y +15.3R 2.1/wk, Exness 6y +37.1R (+17.6R after cost), halves +, noTop5 +"
+  },
+  {
+   "name": "S9454-DayFib-USTEC-Day",
+   "asset": "USTECm",
+   "added": "2027-01-01",
+   "proof": "fast",
+   "why": "1 Jan replacement: 2y +16.6R 2.1/wk, Exness 6y +54.9R (+30.4R after cost), halves +, noTop5 +"
   }
  ]
 }
