@@ -434,6 +434,27 @@
    "added": "2027-01-02",
    "proof": "fast",
    "why": "SPREAD script (Aly 2 Jan 01:19). LOW cost: 2y +2.6R 6/wk, 6y +58.9R, unseen +57.6R. Standard cost: 2y -32, 6y -85, unseen +9. Never SMALL."
+  },
+  {
+   "name": "S9459-CamFade-US500-Eve",
+   "asset": "US500m",
+   "added": "2027-01-02",
+   "proof": "fast",
+   "why": "2 Jan real-cost search (Aly 01:35): real cost (spread+0.02R): 2y +15.9R 2.4/wk, 6y +25.9R, unseen 2016-20 +34.8R (3/5 yrs +); ~3.5h trades; thin (60m versions ~0)"
+  },
+  {
+   "name": "S9460-CloseHi25-JP225",
+   "asset": "JP225m",
+   "added": "2027-01-02",
+   "proof": "fast",
+   "why": "2 Jan real-cost search (Aly 01:35): factory S9999 on JP225: real cost 2y +10.1R 2.6/wk, 6y +26.8R, unseen 2016-20 +29.8R (3/5 yrs +); ~7h trades"
+  },
+  {
+   "name": "S9461-FractVol-DE30",
+   "asset": "DE30m",
+   "added": "2027-01-02",
+   "proof": "fast",
+   "why": "2 Jan real-cost search (Aly 01:35): real cost: 2y +5.7R 3.4/wk, 6y +26.5R, unseen +3.6R on 122 trades (3/5 yrs +); ~8h trades; overlap S9451 29%; thin"
   }
  ]
 }
