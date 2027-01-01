@@ -176,6 +176,11 @@
    "asset": "DE30m",
    "added": "2026-12-31",
    "why": "non-gold batch (2+/wk rule): 2y n170 2.7/wk avg+0.15R +26R; Exness 6y +80R 5/6 yrs (2025 +41, 2026 +19); 15m 10-12 Cairo, OBV lead OR VP breakout, TP3, hold 480"
+  },
+  {
+   "name": "S9452-MomClose-BTC-Morning",
+   "asset": "BTCUSDm",
+   "why": "2-year + Exness 6-year after cost passed 1 Jan (1.6/wk exception, Aly OK)"
   }
  ],
  "keep": [

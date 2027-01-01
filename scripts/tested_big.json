@@ -462,6 +462,13 @@
    "added": "2026-12-31",
    "why": "non-gold batch (2+/wk rule): 2y n170 2.7/wk avg+0.15R +26R; Exness 6y +80R 5/6 yrs (2025 +41, 2026 +19); 15m 10-12 Cairo, OBV lead OR VP breakout, TP3, hold 480",
    "proof": "fast"
+  },
+  {
+   "name": "S9452-MomClose-BTC-Morning",
+   "asset": "BTCUSDm",
+   "added": "2027-01-01",
+   "proof": "fast",
+   "why": "1 Jan replacement, EXCEPTION OK'd by Aly 14:49 (1.6 trades/week): 2y +30.9R, Exness 6y +62.2R (+40R after cost), halves +, noTop5 +"
   }
  ]
 }
