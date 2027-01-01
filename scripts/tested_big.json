@@ -233,13 +233,6 @@
    "proof": "fast"
   },
   {
-   "name": "S9416-TrendRunner-USTEC",
-   "asset": "USTECm",
-   "added": "2026-12-22",
-   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +11R (4 of 6 years +), medium 4h",
-   "proof": "fast"
-  },
-  {
    "name": "S9417-DE30Lead-USTEC",
    "asset": "USTECm",
    "added": "2026-12-22",
@@ -282,27 +275,6 @@
    "proof": "fast"
   },
   {
-   "name": "S9425-MACDPull-Gold-Night",
-   "asset": "XAUUSDm",
-   "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea from weekly factory S9708): 2-year luck checks + 5 years +21R (5/6 yrs), medium ~4h",
-   "proof": "fast"
-  },
-  {
-   "name": "S9426-RSIRegime-Gold-PM",
-   "asset": "XAUUSDm",
-   "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea S9718): 2-year luck checks + 5 years +32R, slow ~4-5h",
-   "proof": "fast"
-  },
-  {
-   "name": "S9428-Chand-USTEC-Europe",
-   "asset": "USTECm",
-   "added": "2026-12-26",
-   "why": "batch 27 Dec (early 26 Dec, idea S9704): 2-year luck checks + 5 years +9R, slow ~7h",
-   "proof": "fast"
-  },
-  {
    "name": "S9430-TKCross-USTEC-Europe",
    "asset": "USTECm",
    "added": "2026-12-26",
@@ -321,13 +293,6 @@
    "asset": "USTECm",
    "added": "2026-12-27",
    "why": "batch 28 Dec (factory S9701 on 1h, stop 0.5x): 2-year luck checks + 5 years +47R 6/6 years, medium ~3-4h",
-   "proof": "fast"
-  },
-  {
-   "name": "S9433-Ribbon-JP225-Asia",
-   "asset": "JP225m",
-   "added": "2026-12-27",
-   "why": "batch 28 Dec (factory S9709 on 1h, stop 0.5x): 2-year luck checks + 5 years +45R 5/6 years, medium ~3h",
    "proof": "fast"
   },
   {
@@ -373,13 +338,6 @@
    "proof": "fast"
   },
   {
-   "name": "S9439-InsideDay-Gold-2h",
-   "asset": "XAUUSDm",
-   "added": "2026-12-29",
-   "why": "batch 30 Dec: 2y n82 0.8/wk avg+0.42R +34R; Exness 6y +27R 4/6 yrs + (2025 +23, 2026 +9); 2h 02-12 Cairo, TP3, hold 480",
-   "proof": "fast"
-  },
-  {
    "name": "S9440-MACDPull-Gold-2h",
    "asset": "XAUUSDm",
    "added": "2026-12-29",
@@ -408,13 +366,6 @@
    "proof": "fast"
   },
   {
-   "name": "S9444-MACDPull-BTC-Evening",
-   "asset": "BTCUSDm",
-   "added": "2026-12-30",
-   "why": "non-gold batch: 2y n228 2.1/wk avg+0.135R +31R; Exness 6y +31R 4/6 yrs (2025 +11, 2026 +17); 30m 16-20 Cairo, TP3, hold 480",
-   "proof": "fast"
-  },
-  {
    "name": "S9445-ImpulsePull-US30-Morning",
    "asset": "US30m",
    "added": "2026-12-30",
@@ -426,13 +377,6 @@
    "asset": "BTCUSDm",
    "added": "2026-12-30",
    "why": "non-gold batch: 2y n55 0.5/wk avg+0.37R +20R; Exness 6y +19R, 2024-26 all +; 1h 02-12 Cairo, TP1.5, hold 480",
-   "proof": "fast"
-  },
-  {
-   "name": "S9447-VPBreakVol-JP225-Asia",
-   "asset": "JP225m",
-   "added": "2026-12-31",
-   "why": "non-gold batch (2+/wk rule): 2y n192 3.0/wk avg+0.13R +26R; Exness 6y +52R 4/6 yrs (2026 +30); 15m 00-08 Cairo, TP3, hold 240",
    "proof": "fast"
   },
   {
@@ -450,13 +394,6 @@
    "proof": "fast"
   },
   {
-   "name": "S9450-DIPOC-USTEC-Evening",
-   "asset": "USTECm",
-   "added": "2026-12-31",
-   "why": "non-gold batch (2+/wk rule): 2y n161 2.6/wk avg+0.18R +29R; Exness 6y +91R all 6 yrs +; 30m 16-20 Cairo, DI-cross OR POC pullback, TP3, hold 480",
-   "proof": "fast"
-  },
-  {
    "name": "S9451-OBVVP-DE30-Morning",
    "asset": "DE30m",
    "added": "2026-12-31",
@@ -469,20 +406,6 @@
    "added": "2027-01-01",
    "proof": "fast",
    "why": "1 Jan replacement, EXCEPTION OK'd by Aly 14:49 (1.6 trades/week): 2y +30.9R, Exness 6y +62.2R (+40R after cost), halves +, noTop5 +"
-  },
-  {
-   "name": "S9453-CCI-USTEC-Asia",
-   "asset": "USTECm",
-   "added": "2027-01-01",
-   "proof": "fast",
-   "why": "1 Jan replacement: 2y +15.3R 2.1/wk, Exness 6y +37.1R (+17.6R after cost), halves +, noTop5 +"
-  },
-  {
-   "name": "S9454-DayFib-USTEC-Day",
-   "asset": "USTECm",
-   "added": "2027-01-01",
-   "proof": "fast",
-   "why": "1 Jan replacement: 2y +16.6R 2.1/wk, Exness 6y +54.9R (+30.4R after cost), halves +, noTop5 +"
   },
   {
    "name": "S9455-CamBrk-USTEC",

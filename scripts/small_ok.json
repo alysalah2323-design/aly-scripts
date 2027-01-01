@@ -48,12 +48,6 @@
    "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +45R (5 of 6 years +), slow 8h"
   },
   {
-   "name": "S9416-TrendRunner-USTEC",
-   "asset": "USTECm",
-   "added": "2026-12-22",
-   "why": "daily batch 22 Dec: 2-year test all luck checks + 5 years +11R (4 of 6 years +), medium 4h"
-  },
-  {
    "name": "S9417-DE30Lead-USTEC",
    "asset": "USTECm",
    "added": "2026-12-22",
@@ -67,38 +61,11 @@
    "replaces": "S19-InsideBar"
   },
   {
-   "name": "S9425-MACDPull-Gold-Night",
-   "asset": "XAUUSDm",
-   "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea from weekly factory S9708): 2-year luck checks + 5 years +21R (5/6 yrs), medium ~4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
-   "name": "S9426-RSIRegime-Gold-PM",
-   "asset": "XAUUSDm",
-   "added": "2026-12-26",
-   "why": "daily batch 26 Dec (gold day 3, idea S9718): 2-year luck checks + 5 years +32R, slow ~4-5h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
-   "name": "S9428-Chand-USTEC-Europe",
-   "asset": "USTECm",
-   "added": "2026-12-26",
-   "why": "batch 27 Dec (early 26 Dec, idea S9704): 2-year luck checks + 5 years +9R, slow ~7h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
-   "all_hours": true
-  },
-  {
    "name": "S9432-STHA-USTEC-Evening",
    "asset": "USTECm",
    "added": "2026-12-27",
    "why": "batch 28 Dec (factory S9701 on 1h, stop 0.5x): 2-year luck checks + 5 years +47R 6/6 years, medium ~3-4h | 31 Dec: HOURS PASS (closed-hours trades win on Exness 6y and 2025-26) - may trade 12-16 / 20-24 in SMALL from v18w",
    "all_hours": true
-  },
-  {
-   "name": "S9433-Ribbon-JP225-Asia",
-   "asset": "JP225m",
-   "added": "2026-12-27",
-   "why": "batch 28 Dec (factory S9709 on 1h, stop 0.5x): 2-year luck checks + 5 years +45R 5/6 years, medium ~3h"
   },
   {
    "name": "S9437-VA80-US500-Morning",
@@ -110,12 +77,6 @@
    "asset": "XAUUSDm",
    "added": "2026-12-29",
    "why": "batch 30 Dec: 2y n139 1.3/wk avg+0.22R +30R; Exness 6y +46R 4/6 yrs + (2025 +20, 2026 +16); 2h 02-12 Cairo, TP3, hold 480"
-  },
-  {
-   "name": "S9439-InsideDay-Gold-2h",
-   "asset": "XAUUSDm",
-   "added": "2026-12-29",
-   "why": "batch 30 Dec: 2y n82 0.8/wk avg+0.42R +34R; Exness 6y +27R 4/6 yrs + (2025 +23, 2026 +9); 2h 02-12 Cairo, TP3, hold 480"
   },
   {
    "name": "S9440-MACDPull-Gold-2h",
@@ -142,12 +103,6 @@
    "why": "non-gold batch: 2y n68 1.1/wk avg+0.36R +25R; Exness 6y +22R 5/6 yrs; 30m 16-20 Cairo, TP3, hold 240"
   },
   {
-   "name": "S9444-MACDPull-BTC-Evening",
-   "asset": "BTCUSDm",
-   "added": "2026-12-30",
-   "why": "non-gold batch: 2y n228 2.1/wk avg+0.135R +31R; Exness 6y +31R 4/6 yrs (2025 +11, 2026 +17); 30m 16-20 Cairo, TP3, hold 480"
-  },
-  {
    "name": "S9445-ImpulsePull-US30-Morning",
    "asset": "US30m",
    "added": "2026-12-30",
@@ -160,18 +115,6 @@
    "why": "non-gold batch: 2y n55 0.5/wk avg+0.37R +20R; Exness 6y +19R, 2024-26 all +; 1h 02-12 Cairo, TP1.5, hold 480"
   },
   {
-   "name": "S9447-VPBreakVol-JP225-Asia",
-   "asset": "JP225m",
-   "added": "2026-12-31",
-   "why": "non-gold batch (2+/wk rule): 2y n192 3.0/wk avg+0.13R +26R; Exness 6y +52R 4/6 yrs (2026 +30); 15m 00-08 Cairo, TP3, hold 240"
-  },
-  {
-   "name": "S9450-DIPOC-USTEC-Evening",
-   "asset": "USTECm",
-   "added": "2026-12-31",
-   "why": "non-gold batch (2+/wk rule): 2y n161 2.6/wk avg+0.18R +29R; Exness 6y +91R all 6 yrs +; 30m 16-20 Cairo, DI-cross OR POC pullback, TP3, hold 480"
-  },
-  {
    "name": "S9451-OBVVP-DE30-Morning",
    "asset": "DE30m",
    "added": "2026-12-31",
@@ -181,16 +124,6 @@
    "name": "S9452-MomClose-BTC-Morning",
    "asset": "BTCUSDm",
    "why": "2-year + Exness 6-year after cost passed 1 Jan (1.6/wk exception, Aly OK)"
-  },
-  {
-   "name": "S9453-CCI-USTEC-Asia",
-   "asset": "USTECm",
-   "why": "2-year + Exness 6-year after cost passed 1 Jan"
-  },
-  {
-   "name": "S9454-DayFib-USTEC-Day",
-   "asset": "USTECm",
-   "why": "2-year + Exness 6-year after cost passed 1 Jan"
   },
   {
    "name": "S9455-CamBrk-USTEC",
