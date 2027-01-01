@@ -191,6 +191,11 @@
    "name": "S9454-DayFib-USTEC-Day",
    "asset": "USTECm",
    "why": "2-year + Exness 6-year after cost passed 1 Jan"
+  },
+  {
+   "name": "S9455-CamBrk-USTEC",
+   "asset": "USTECm",
+   "why": "2-year + Exness 6-year after cost passed 1 Jan"
   }
  ],
  "keep": [

@@ -483,6 +483,13 @@
    "added": "2027-01-01",
    "proof": "fast",
    "why": "1 Jan replacement: 2y +16.6R 2.1/wk, Exness 6y +54.9R (+30.4R after cost), halves +, noTop5 +"
+  },
+  {
+   "name": "S9455-CamBrk-USTEC",
+   "asset": "USTECm",
+   "added": "2027-01-01",
+   "proof": "fast",
+   "why": "1 Jan replacement: 2y +11.8R 2.4/wk, Exness 6y +51.3R (+19.8R after cost), every year +"
   }
  ]
 }
