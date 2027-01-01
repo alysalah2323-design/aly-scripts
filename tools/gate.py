@@ -47,8 +47,24 @@ for it in items:
         if hrs and out/len(hrs)>0.2: why.append(f"{out}/{len(hrs)} signals in SMALL closed hours")
         new=it.get("added","")>="2026-12-31"
         if new and wk<2: why.append(f"only {wk:.1f} signals/week (rule: 2+)")
+        # 01JAN (Aly: "no more going backwards"): Exness 2-year AND 6-year must both be positive, 6y also after -0.05R/trade,
+        # run exactly like the bot (ATR14*SL_ATR or own sl_series, TP_R, MAX_HOLD_MIN). Same harness as the 31 Dec audit.
+        res={}
+        for cname in ("cache_live","cache_ex5y_nowsp"):
+            B.CACHE=f"/home/claude/DATA/{cname}"; m1=B.load_m1(a); bb=B.resample(m1,tf)
+            d2={k:bb[k] for k in ["time","open","high","low","close","volume"]}; d2["tf"]=tf; d2["symbol"]=a
+            s2=np.asarray(mod.signals_series(d2)).astype(int); a2=tvlib.atr(bb["high"],bb["low"],bb["close"],14)*float(mod.SL_ATR)
+            if hasattr(mod,"sl_series"):
+                own2=np.asarray(mod.sl_series(d2),float); a2=np.where(np.isfinite(own2)&(own2>0),own2,a2)
+            tr=B.simulate(s2,bb,m1,a2,1.0,float(getattr(mod,"TP_R",1.0)),"BTC" in a,getattr(mod,"MAX_HOLD_MIN",None))
+            res[cname]=[t[2] for t in tr]
+        B.CACHE="/home/claude/DATA/cache_live"
+        y2,y6=sum(res["cache_live"]),sum(res["cache_ex5y_nowsp"]); y6c=y6-0.05*len(res["cache_ex5y_nowsp"])
+        if y2<=0: why.append(f"2-year {y2:+.1f}R")
+        if y6<=0: why.append(f"Exness 6-year {y6:+.1f}R")
+        elif y6c<=0: why.append(f"Exness 6-year {y6:+.1f}R but {y6c:+.1f}R after cost (weak)")
         tag="FAIL" if why else "PASS"; bad+=bool(why)
-        print(f"{tag} {nm:34s} {a:8s} {TFS[tf]} {wk:4.1f}/wk last120d  {'; '.join(why)}")
+        print(f"{tag} {nm:34s} {a:8s} {TFS[tf]} {wk:4.1f}/wk last120d  2y {y2:+.1f}R  6y {y6:+.1f}R (cost {y6c:+.1f})  {'; '.join(why)}")
     except Exception as e:
         bad+=1; print(f"FAIL {nm:34s} {a:8s} ERROR {str(e)[:90]}")
 print(f"\nchecked {n}, failed {bad}"); print("GATE PASS" if bad==0 and n>0 else "GATE FAIL")
