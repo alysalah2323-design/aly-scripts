@@ -63,10 +63,14 @@ for it in items:
         B.CACHE="/home/claude/DATA/cache_live"
         if new and wk2 is not None and wk2<2: why.append(f"only {wk2:.1f} trades/week on the 2-year test (rule: 2+)")
         if wk<1: why.append(f"only {wk:.1f} signals/week in the last 120 days")
-        y2,y6=sum(res["cache_live"]),sum(res["cache_ex5y_nowsp"]); y6c=y6-0.05*len(res["cache_ex5y_nowsp"])
-        if y2<=0: why.append(f"2-year {y2:+.1f}R")
-        if y6<=0: why.append(f"Exness 6-year {y6:+.1f}R")
-        elif y6c<=0: why.append(f"Exness 6-year {y6:+.1f}R but {y6c:+.1f}R after cost (weak)")
+        # 02JAN (Aly 01:27): cost = the REAL one measured from 441 live BIG trades - entry slippage ~0R, stop-outs ~-0.015R ->
+        #   real spread + 0.02R/trade. B.simulate already takes 0.05R off every trade (the old gate then took ANOTHER 0.05R = 0.10R),
+        #   so add back 0.03R per trade to judge at 0.02R.
+        REAL_X = 0.02; k2, k6 = len(res["cache_live"]), len(res["cache_ex5y_nowsp"])
+        y2 = sum(res["cache_live"]) + (B.EXTRA_COST_R - REAL_X) * k2; y6 = sum(res["cache_ex5y_nowsp"]) + (B.EXTRA_COST_R - REAL_X) * k6
+        y6c = sum(res["cache_ex5y_nowsp"])          # at the old 0.05R, shown for reference only
+        if y2<=0: why.append(f"2-year {y2:+.1f}R (real cost)")
+        if y6<=0: why.append(f"Exness 6-year {y6:+.1f}R (real cost)")
         tag="FAIL" if why else "PASS"; bad+=bool(why)
         print(f"{tag} {nm:34s} {a:8s} {TFS[tf]} {wk:4.1f}/wk last120d {wk2:.1f}/wk 2y  2y {y2:+.1f}R  6y {y6:+.1f}R (cost {y6c:+.1f})  {'; '.join(why)}")
     except Exception as e:
