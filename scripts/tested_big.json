@@ -413,6 +413,27 @@
    "added": "2027-01-01",
    "proof": "fast",
    "why": "1 Jan replacement: 2y +11.8R 2.4/wk, Exness 6y +51.3R (+19.8R after cost), every year +"
+  },
+  {
+   "name": "S9456-SPREAD-Donch40-USTEC",
+   "asset": "USTECm",
+   "added": "2027-01-02",
+   "proof": "fast",
+   "why": "SPREAD script (Aly 2 Jan 01:19: watch in BIG). Wins only at LOW cost (spread x0.4 +0.02R): 2y +14.9R 5/wk, 6y +73.5R, unseen 2016-20 +70.3R. At Standard cost ~0 (2y +2.3, 6y +1.1, unseen +3.3). Never SMALL."
+  },
+  {
+   "name": "S9457-SPREAD-HTFTrend-JP225-AM",
+   "asset": "JP225m",
+   "added": "2027-01-02",
+   "proof": "fast",
+   "why": "SPREAD script (Aly 2 Jan 01:19). LOW cost: 2y +19.6R 2.8/wk, 6y +53.3R, unseen +21.9R. Standard cost: 2y +12.1, 6y +3.9, unseen -6.4. Never SMALL."
+  },
+  {
+   "name": "S9458-SPREAD-MomEve-BTC",
+   "asset": "BTCUSDm",
+   "added": "2027-01-02",
+   "proof": "fast",
+   "why": "SPREAD script (Aly 2 Jan 01:19). LOW cost: 2y +2.6R 6/wk, 6y +58.9R, unseen +57.6R. Standard cost: 2y -32, 6y -85, unseen +9. Never SMALL."
   }
  ]
 }
