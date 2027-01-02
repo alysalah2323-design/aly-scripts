@@ -455,6 +455,13 @@
    "added": "2027-01-02",
    "proof": "fast",
    "why": "2 Jan real-cost search (Aly 01:35): real cost: 2y +5.7R 3.4/wk, 6y +26.5R, unseen +3.6R on 122 trades (3/5 yrs +); ~8h trades; overlap S9451 29%; thin"
+  },
+  {
+   "name": "S9462-CamEMA-BTC",
+   "asset": "BTCUSDm",
+   "added": "2027-01-02",
+   "proof": "fast",
+   "why": "2 Jan daily search (real cost): factory S9900 on BTC: 2y +3.5R 3.0/wk, 6y +20.3R, unseen Binance 2018-20 +53.0R (3 yrs +); ~4h trades; overlap S9452 7% S9442 1%"
   }
  ]
 }

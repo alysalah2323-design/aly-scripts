@@ -131,6 +131,11 @@
    "added": "2027-01-02",
    "all_hours": true,
    "why": "2 Jan (Aly 02:12): trial team + HOURS PASS - real cost, own hours vs SMALL hours: 6y +47R vs +19R, unseen 2016-20 +15R vs +11R, 2y +23R vs +15R (better on all 3)"
+  },
+  {
+   "name": "S9462-CamEMA-BTC",
+   "asset": "BTCUSDm",
+   "why": "2 Jan daily search (real cost): factory S9900 on BTC: 2y +3.5R 3.0/wk, 6y +20.3R, unseen Binance 2018-20 +53.0R (3 yrs +); ~4h trades; overlap S9452 7% S9442 1%"
   }
  ],
  "keep": [
