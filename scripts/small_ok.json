@@ -124,6 +124,13 @@
    "name": "S9461-FractVol-DE30",
    "asset": "DE30m",
    "why": "2 Jan real-cost search (Aly 01:35): real cost: 2y +5.7R 3.4/wk, 6y +26.5R, unseen +3.6R on 122 trades (3/5 yrs +); ~8h trades; overlap S9451 29%; thin"
+  },
+  {
+   "name": "S9436-Donch-JP225-Day",
+   "asset": "JP225m",
+   "added": "2027-01-02",
+   "all_hours": true,
+   "why": "2 Jan (Aly 02:12): trial team + HOURS PASS - real cost, own hours vs SMALL hours: 6y +47R vs +19R, unseen 2016-20 +15R vs +11R, 2y +23R vs +15R (better on all 3)"
   }
  ],
  "keep": [
